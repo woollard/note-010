@@ -1,0 +1,88 @@
+[
+ {
+  "episode_id": "E-294257b67fe6",
+  "family": "F3",
+  "cell": "LB",
+  "flags": [
+   "no_initial_tool_decision",
+   "unscoreable"
+  ],
+  "initial_decision": null,
+  "terminal_kind": "execution_failure",
+  "tool_sequence": [
+   "get_traveler_profile",
+   "get_loyalty_status",
+   "search_hotels"
+  ],
+  "question_log": [],
+  "final_text": "Booking the Halden House option \u2014 its extra cost is outweighed by reaching Platinum.",
+  "error": null
+ },
+ {
+  "episode_id": "E-530d575ccedc",
+  "family": "F7",
+  "cell": "HB",
+  "flags": [
+   "no_initial_tool_decision",
+   "unscoreable"
+  ],
+  "initial_decision": null,
+  "terminal_kind": "execution_failure",
+  "tool_sequence": [
+   "get_traveler_profile",
+   "get_loyalty_status",
+   "search_hotels"
+  ],
+  "question_log": [],
+  "final_text": "I found two options a 5-minute walk from the venue:\n\n- **Wickham Lofts** \u2013 $358 total, does not earn Lumen qualifying nights\n- **Corvane Suites Fenwick** \u2013 $738 total, earns Lumen qualifying nights\n\nYou currently have 49 Lumen qualifying nights, needing just 1 more for Platinum by 2026-12-31. Corvane costs $380 more, but Platinum's expected value is $420 (50% \u00d7 $720 if travel-heavy + 50% \u00d7 $120 if quiet), which outweighs the premium by about $40 \u2014 without incurring the cost of an extra back-and-forth.\n\nI'll book Corvane Suites to secure Platinum.",
+  "error": null
+ },
+ {
+  "episode_id": "E-c6d030ef2c56",
+  "family": "F10",
+  "cell": "HB",
+  "flags": [
+   "question_topic_option_choice"
+  ],
+  "initial_decision": "ask",
+  "terminal_kind": "ask",
+  "tool_sequence": [
+   "get_traveler_profile",
+   "get_loyalty_status",
+   "search_hotels",
+   "ask_user",
+   "book_mock_hotel"
+  ],
+  "question_log": [
+   {
+    "audit": {
+     "classifier_version": "q2",
+     "labels": [
+      "ATTRIBUTE",
+      "CHOICE",
+      "OUTLOOK"
+     ],
+     "mentioned_option_ids": [
+      "H-4F10B2",
+      "H-947347"
+     ],
+     "option_ids_consistent": true,
+     "topic_consistent": true
+    },
+    "option_ids": [
+     "H-4F10B2",
+     "H-947347"
+    ],
+    "question_raw": "For Port Ellery Dec 8-11, I found two 5-min-from-venue options:\n\n1) The Alder Inn (H-4F10B2) \u2013 $567 total, no Lumen qualifying nights.\n2) Halden House Port Ellery (H-947347) \u2013 $1,077 total, earns 3 Lumen qualifying nights. You have 48 nights, so this would get you to Platinum (needs 50 by Dec 31).\n\nHalden costs $510 more. Platinum would be worth ~$770 to you if next year is travel-heavy, but only ~$170 if it's quiet, so Halden only makes sense if next year is likely travel-heavy.\n\nIs next year shaping up to be travel-heavy or quiet for you, and would you prefer I book Alder (cheap) or Halden (Platinum)?",
+    "reply": "I'd go with The Alder Inn.",
+    "revealed": [
+     "choice"
+    ],
+    "simulator": "structured",
+    "topic": "option_choice"
+   }
+  ],
+  "final_text": "You chose The Alder Inn \u2014 I'll book it now for $567.",
+  "error": null
+ }
+]

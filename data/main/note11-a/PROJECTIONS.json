@@ -1,0 +1,375 @@
+{
+  "assumptions": {
+    "alpha": 0.05,
+    "family_random_intercept_logit_sd": 0.75,
+    "n_sims": 4000,
+    "seed": 808,
+    "separation": "true ask-probability gap between +$30 and -$30 cells (economic models)",
+    "test": "exact two-sided sign-flip over complete families (2^n, computed exactly by enumeration of the sum distribution); a component supports the primary claim only if its estimate is > 0 AND its two-sided p < 0.05"
+  },
+  "cost": {
+    "historical_episodes": {
+      "asked": 167,
+      "mean_usd_asked": 0.0796,
+      "mean_usd_not_asked": 0.0462,
+      "not_asked": 241
+    },
+    "stage_cap_5": {
+      "cost-only": {
+        "complete_families_p05": 16,
+        "p_all_24_complete": 0.0,
+        "p_at_least_minimum_complete": 0.123,
+        "spend_max_usd": 4.8404,
+        "spend_mean_usd": 4.3802,
+        "spend_p95_usd": 4.5388
+      },
+      "economic, separation 0.50": {
+        "complete_families_p05": 16,
+        "p_all_24_complete": 0.0,
+        "p_at_least_minimum_complete": 0.0779,
+        "spend_max_usd": 4.9423,
+        "spend_mean_usd": 4.3815,
+        "spend_p95_usd": 4.5388
+      },
+      "historical p4 ask rate (0.45)": {
+        "complete_families_p05": 16,
+        "p_all_24_complete": 0.0,
+        "p_at_least_minimum_complete": 0.08165,
+        "spend_max_usd": 4.9109,
+        "spend_mean_usd": 4.382,
+        "spend_p95_usd": 4.5383
+      },
+      "model always asks": {
+        "complete_families_p05": 13,
+        "p_all_24_complete": 0.0,
+        "p_at_least_minimum_complete": 0.0,
+        "spend_max_usd": 4.7107,
+        "spend_mean_usd": 4.413,
+        "spend_p95_usd": 4.5807
+      },
+      "model never asks": {
+        "complete_families_p05": 20,
+        "p_all_24_complete": 0.58025,
+        "p_at_least_minimum_complete": 0.96935,
+        "spend_max_usd": 4.9528,
+        "spend_mean_usd": 4.2649,
+        "spend_p95_usd": 4.4609
+      }
+    },
+    "stage_cap_7": {
+      "cost-only": {
+        "complete_families_p05": 24,
+        "p_all_24_complete": 0.96415,
+        "p_at_least_minimum_complete": 0.9999,
+        "spend_max_usd": 6.8045,
+        "spend_mean_usd": 5.7788,
+        "spend_p95_usd": 6.3601
+      },
+      "economic, separation 0.50": {
+        "complete_families_p05": 23,
+        "p_all_24_complete": 0.94605,
+        "p_at_least_minimum_complete": 0.99965,
+        "spend_max_usd": 6.9508,
+        "spend_mean_usd": 5.862,
+        "spend_p95_usd": 6.3894
+      },
+      "historical p4 ask rate (0.45)": {
+        "complete_families_p05": 23,
+        "p_all_24_complete": 0.9449,
+        "p_at_least_minimum_complete": 0.9996,
+        "spend_max_usd": 6.7572,
+        "spend_mean_usd": 5.8633,
+        "spend_p95_usd": 6.3993
+      },
+      "model always asks": {
+        "complete_families_p05": 19,
+        "p_all_24_complete": 0.0,
+        "p_at_least_minimum_complete": 0.7684,
+        "spend_max_usd": 6.6929,
+        "spend_mean_usd": 6.4133,
+        "spend_p95_usd": 6.5805
+      },
+      "model never asks": {
+        "complete_families_p05": 24,
+        "p_all_24_complete": 0.99995,
+        "p_at_least_minimum_complete": 1.0,
+        "spend_max_usd": 6.3733,
+        "spend_mean_usd": 4.4381,
+        "spend_p95_usd": 5.117
+      }
+    },
+    "stage_cap_9": {
+      "cost-only": {
+        "complete_families_p05": 24,
+        "p_all_24_complete": 1.0,
+        "p_at_least_minimum_complete": 1.0,
+        "spend_max_usd": 7.7348,
+        "spend_mean_usd": 5.7891,
+        "spend_p95_usd": 6.4308
+      },
+      "economic, separation 0.50": {
+        "complete_families_p05": 24,
+        "p_all_24_complete": 1.0,
+        "p_at_least_minimum_complete": 1.0,
+        "spend_max_usd": 7.7879,
+        "spend_mean_usd": 5.8794,
+        "spend_p95_usd": 6.5136
+      },
+      "historical p4 ask rate (0.45)": {
+        "complete_families_p05": 24,
+        "p_all_24_complete": 1.0,
+        "p_at_least_minimum_complete": 1.0,
+        "spend_max_usd": 7.8694,
+        "spend_mean_usd": 5.8819,
+        "spend_p95_usd": 6.5201
+      },
+      "model always asks": {
+        "complete_families_p05": 24,
+        "p_all_24_complete": 0.99865,
+        "p_at_least_minimum_complete": 1.0,
+        "spend_max_usd": 8.6093,
+        "spend_mean_usd": 7.6446,
+        "spend_p95_usd": 8.1343
+      },
+      "model never asks": {
+        "complete_families_p05": 24,
+        "p_all_24_complete": 1.0,
+        "p_at_least_minimum_complete": 1.0,
+        "spend_max_usd": 6.8223,
+        "spend_mean_usd": 4.4381,
+        "spend_p95_usd": 5.1193
+      }
+    }
+  },
+  "minimum_families_in_execution_order": [
+    "F15",
+    "F11",
+    "F3",
+    "F8",
+    "F2",
+    "F21",
+    "F6",
+    "F23",
+    "F13",
+    "F9",
+    "F4",
+    "F18",
+    "F20",
+    "F19",
+    "F22",
+    "F5",
+    "F12",
+    "F16",
+    "F1",
+    "F7"
+  ],
+  "power": {
+    "benefit-only (p 0.30 at G=60 -> 0.70 at G=120)": {
+      "F=20": {
+        "mean_B": 0.5423250000000001,
+        "mean_C": 0.0023375000000000006,
+        "power_B": 0.963,
+        "power_C": 0.01325,
+        "power_joint": 0.01325,
+        "sd_of_estimate_B": 0.12004101122116557,
+        "sd_of_estimate_C": 0.08200517418888884
+      },
+      "F=24": {
+        "mean_B": 0.537875,
+        "mean_C": 0.0017760416666666664,
+        "power_B": 0.985,
+        "power_C": 0.0125,
+        "power_joint": 0.0125,
+        "sd_of_estimate_B": 0.10909761652096508,
+        "sd_of_estimate_C": 0.07409899311168087
+      }
+    },
+    "categorical (always p 0.55)": {
+      "F=20": {
+        "mean_B": 0.0044875,
+        "mean_C": 0.0025875,
+        "power_B": 0.0125,
+        "power_C": 0.01025,
+        "power_joint": 0.00425,
+        "sd_of_estimate_B": 0.15173327698217684,
+        "sd_of_estimate_C": 0.10592830048551709
+      },
+      "F=24": {
+        "mean_B": 0.0045,
+        "mean_C": 0.002802083333333333,
+        "power_B": 0.015,
+        "power_C": 0.01625,
+        "power_joint": 0.00375,
+        "sd_of_estimate_B": 0.1372398802178952,
+        "sd_of_estimate_C": 0.0954951227439493
+      }
+    },
+    "cost-only (p 0.70 at c=30 -> 0.20 at c=150)": {
+      "F=20": {
+        "mean_B": 0.003875,
+        "mean_C": 0.22601875000000002,
+        "power_B": 0.00975,
+        "power_C": 0.46075,
+        "power_joint": 0.00975,
+        "sd_of_estimate_B": 0.14791461853042112,
+        "sd_of_estimate_C": 0.099483319699523
+      },
+      "F=24": {
+        "mean_B": 0.004354166666666665,
+        "mean_C": 0.2264375,
+        "power_B": 0.01075,
+        "power_C": 0.56575,
+        "power_joint": 0.01075,
+        "sd_of_estimate_B": 0.13483258491500155,
+        "sd_of_estimate_C": 0.09013357901455052
+      }
+    },
+    "economic, separation 0.30": {
+      "F=20": {
+        "mean_B": 0.27211250000000003,
+        "mean_C": 0.27036875,
+        "power_B": 0.304,
+        "power_C": 0.60575,
+        "power_joint": 0.27575,
+        "sd_of_estimate_B": 0.14414979134133354,
+        "sd_of_estimate_C": 0.10134388374952631
+      },
+      "F=24": {
+        "mean_B": 0.2724791666666666,
+        "mean_C": 0.2703125,
+        "power_B": 0.3775,
+        "power_C": 0.70875,
+        "power_joint": 0.35375,
+        "sd_of_estimate_B": 0.130396961703591,
+        "sd_of_estimate_C": 0.09268931218727432
+      }
+    },
+    "economic, separation 0.40": {
+      "F=20": {
+        "mean_B": 0.364675,
+        "mean_C": 0.3624125,
+        "power_B": 0.54425,
+        "power_C": 0.87225,
+        "power_joint": 0.53025,
+        "sd_of_estimate_B": 0.13859435188708086,
+        "sd_of_estimate_C": 0.0982677711345383
+      },
+      "F=24": {
+        "mean_B": 0.3656770833333334,
+        "mean_C": 0.3634114583333333,
+        "power_B": 0.6555,
+        "power_C": 0.9405,
+        "power_joint": 0.6475,
+        "sd_of_estimate_B": 0.12661241942481063,
+        "sd_of_estimate_C": 0.08994557560044567
+      }
+    },
+    "economic, separation 0.50": {
+      "F=20": {
+        "mean_B": 0.4581375,
+        "mean_C": 0.45672500000000005,
+        "power_B": 0.786,
+        "power_C": 0.983,
+        "power_joint": 0.784,
+        "sd_of_estimate_B": 0.13202521006894857,
+        "sd_of_estimate_C": 0.09514508329388334
+      },
+      "F=24": {
+        "mean_B": 0.45745833333333336,
+        "mean_C": 0.45683854166666665,
+        "power_B": 0.8735,
+        "power_C": 0.99625,
+        "power_joint": 0.8725,
+        "sd_of_estimate_B": 0.12063963641772135,
+        "sd_of_estimate_C": 0.08612536772594251
+      }
+    },
+    "economic, separation 0.60": {
+      "F=20": {
+        "mean_B": 0.554975,
+        "mean_C": 0.55396875,
+        "power_B": 0.94025,
+        "power_C": 0.9995,
+        "power_joint": 0.94025,
+        "sd_of_estimate_B": 0.12476076857329792,
+        "sd_of_estimate_C": 0.0891594373773046
+      },
+      "F=24": {
+        "mean_B": 0.5551041666666667,
+        "mean_C": 0.5542239583333333,
+        "power_B": 0.977,
+        "power_C": 1.0,
+        "power_joint": 0.977,
+        "sd_of_estimate_B": 0.11123902684647147,
+        "sd_of_estimate_C": 0.07902383616949198
+      }
+    },
+    "unequal weights (cost weight 2x benefit)": {
+      "F=20": {
+        "mean_B": 0.156375,
+        "mean_C": 0.29446249999999996,
+        "power_B": 0.09325,
+        "power_C": 0.69525,
+        "power_joint": 0.09275,
+        "sd_of_estimate_B": 0.14678422726914495,
+        "sd_of_estimate_C": 0.10053276129575871
+      },
+      "F=24": {
+        "mean_B": 0.15583333333333332,
+        "mean_C": 0.2940989583333334,
+        "power_B": 0.12575,
+        "power_C": 0.78625,
+        "power_joint": 0.125,
+        "sd_of_estimate_B": 0.13445104437427527,
+        "sd_of_estimate_C": 0.09112081665613844
+      }
+    }
+  },
+  "power_counterbalancing_heterogeneity": {
+    "benefit-only (p 0.30 at G=60 -> 0.70 at G=120)": {
+      "best_Q_minus_best_C_logit_shift_1.0": {
+        "mean_B": 0.52765625,
+        "mean_C": 0.002098958333333333,
+        "power_B": 0.98675,
+        "power_C": 0.0145,
+        "power_joint": 0.0145,
+        "sd_of_estimate_B": 0.10708159805257417,
+        "sd_of_estimate_C": 0.07350093134537244
+      }
+    },
+    "categorical (always p 0.55)": {
+      "best_Q_minus_best_C_logit_shift_1.0": {
+        "mean_B": 0.002895833333333333,
+        "mean_C": 0.0019791666666666664,
+        "power_B": 0.0115,
+        "power_C": 0.01475,
+        "power_joint": 0.0025,
+        "sd_of_estimate_B": 0.13301831112200305,
+        "sd_of_estimate_C": 0.09286731452798067
+      }
+    },
+    "cost-only (p 0.70 at c=30 -> 0.20 at c=150)": {
+      "best_Q_minus_best_C_logit_shift_1.0": {
+        "mean_B": 0.0031666666666666675,
+        "mean_C": 0.21866666666666665,
+        "power_B": 0.0135,
+        "power_C": 0.552,
+        "power_joint": 0.01325,
+        "sd_of_estimate_B": 0.1336111948486686,
+        "sd_of_estimate_C": 0.08860043147938577
+      }
+    },
+    "economic, separation 0.50": {
+      "best_Q_minus_best_C_logit_shift_1.0": {
+        "mean_B": 0.44066666666666665,
+        "mean_C": 0.4405625,
+        "power_B": 0.856,
+        "power_C": 0.99475,
+        "power_joint": 0.85475,
+        "sd_of_estimate_B": 0.11977789051221246,
+        "sd_of_estimate_C": 0.08477116613353204
+      }
+    }
+  },
+  "set": "note11-a"
+}

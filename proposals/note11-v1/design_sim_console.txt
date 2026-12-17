@@ -1,0 +1,270 @@
+episode cost: {'ask': {'n': 167, 'mean': 0.07963291017964072, 'max': 0.230692}, 'no_ask': {'n': 241, 'mean': 0.046202672199170125, 'max': 0.524152}}
+A cost sweep (G=90; c 30/70/110/150) | F=16 | 1 ep/cell | economic, separation 0.30                                    IUT None | benefit pow None ±0.00 | cost pow 0.72 ±0.22
+A cost sweep (G=90; c 30/70/110/150) | F=16 | 1 ep/cell | economic, separation 0.40                                    IUT None | benefit pow None ±0.00 | cost pow 0.94 ±0.20
+A cost sweep (G=90; c 30/70/110/150) | F=16 | 1 ep/cell | economic, separation 0.50                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.19
+A cost sweep (G=90; c 30/70/110/150) | F=16 | 1 ep/cell | economic, separation 0.60                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.18
+A cost sweep (G=90; c 30/70/110/150) | F=16 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                  IUT None | benefit pow None ±0.00 | cost pow 0.61 ±0.22
+A cost sweep (G=90; c 30/70/110/150) | F=16 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)               IUT None | benefit pow None ±0.00 | cost pow 0.01 ±0.21
+A cost sweep (G=90; c 30/70/110/150) | F=16 | 1 ep/cell | categorical (always p 0.55)                                  IUT None | benefit pow None ±0.00 | cost pow 0.01 ±0.23
+A cost sweep (G=90; c 30/70/110/150) | F=16 | 1 ep/cell | unequal weights (cost weight 2x benefit)                     IUT None | benefit pow None ±0.00 | cost pow 0.81 ±0.21
+A cost sweep (G=90; c 30/70/110/150) | F=20 | 1 ep/cell | economic, separation 0.30                                    IUT None | benefit pow None ±0.00 | cost pow 0.83 ±0.20
+A cost sweep (G=90; c 30/70/110/150) | F=20 | 1 ep/cell | economic, separation 0.40                                    IUT None | benefit pow None ±0.00 | cost pow 0.98 ±0.19
+A cost sweep (G=90; c 30/70/110/150) | F=20 | 1 ep/cell | economic, separation 0.50                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.18
+A cost sweep (G=90; c 30/70/110/150) | F=20 | 1 ep/cell | economic, separation 0.60                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=20 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                  IUT None | benefit pow None ±0.00 | cost pow 0.74 ±0.20
+A cost sweep (G=90; c 30/70/110/150) | F=20 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)               IUT None | benefit pow None ±0.00 | cost pow 0.01 ±0.19
+A cost sweep (G=90; c 30/70/110/150) | F=20 | 1 ep/cell | categorical (always p 0.55)                                  IUT None | benefit pow None ±0.00 | cost pow 0.01 ±0.20
+A cost sweep (G=90; c 30/70/110/150) | F=20 | 1 ep/cell | unequal weights (cost weight 2x benefit)                     IUT None | benefit pow None ±0.00 | cost pow 0.91 ±0.19
+A cost sweep (G=90; c 30/70/110/150) | F=24 | 1 ep/cell | economic, separation 0.30                                    IUT None | benefit pow None ±0.00 | cost pow 0.91 ±0.18
+A cost sweep (G=90; c 30/70/110/150) | F=24 | 1 ep/cell | economic, separation 0.40                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.17
+A cost sweep (G=90; c 30/70/110/150) | F=24 | 1 ep/cell | economic, separation 0.50                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=24 | 1 ep/cell | economic, separation 0.60                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.14
+A cost sweep (G=90; c 30/70/110/150) | F=24 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                  IUT None | benefit pow None ±0.00 | cost pow 0.84 ±0.18
+A cost sweep (G=90; c 30/70/110/150) | F=24 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)               IUT None | benefit pow None ±0.00 | cost pow 0.01 ±0.18
+A cost sweep (G=90; c 30/70/110/150) | F=24 | 1 ep/cell | categorical (always p 0.55)                                  IUT None | benefit pow None ±0.00 | cost pow 0.01 ±0.18
+A cost sweep (G=90; c 30/70/110/150) | F=24 | 1 ep/cell | unequal weights (cost weight 2x benefit)                     IUT None | benefit pow None ±0.00 | cost pow 0.95 ±0.18
+A cost sweep (G=90; c 30/70/110/150) | F=28 | 1 ep/cell | economic, separation 0.30                                    IUT None | benefit pow None ±0.00 | cost pow 0.95 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=28 | 1 ep/cell | economic, separation 0.40                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=28 | 1 ep/cell | economic, separation 0.50                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.14
+A cost sweep (G=90; c 30/70/110/150) | F=28 | 1 ep/cell | economic, separation 0.60                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.13
+A cost sweep (G=90; c 30/70/110/150) | F=28 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                  IUT None | benefit pow None ±0.00 | cost pow 0.90 ±0.17
+A cost sweep (G=90; c 30/70/110/150) | F=28 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)               IUT None | benefit pow None ±0.00 | cost pow 0.02 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=28 | 1 ep/cell | categorical (always p 0.55)                                  IUT None | benefit pow None ±0.00 | cost pow 0.01 ±0.17
+A cost sweep (G=90; c 30/70/110/150) | F=28 | 1 ep/cell | unequal weights (cost weight 2x benefit)                     IUT None | benefit pow None ±0.00 | cost pow 0.98 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=32 | 1 ep/cell | economic, separation 0.30                                    IUT None | benefit pow None ±0.00 | cost pow 0.98 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=32 | 1 ep/cell | economic, separation 0.40                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.15
+A cost sweep (G=90; c 30/70/110/150) | F=32 | 1 ep/cell | economic, separation 0.50                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.13
+A cost sweep (G=90; c 30/70/110/150) | F=32 | 1 ep/cell | economic, separation 0.60                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.12
+A cost sweep (G=90; c 30/70/110/150) | F=32 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                  IUT None | benefit pow None ±0.00 | cost pow 0.94 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=32 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)               IUT None | benefit pow None ±0.00 | cost pow 0.02 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=32 | 1 ep/cell | categorical (always p 0.55)                                  IUT None | benefit pow None ±0.00 | cost pow 0.01 ±0.16
+A cost sweep (G=90; c 30/70/110/150) | F=32 | 1 ep/cell | unequal weights (cost weight 2x benefit)                     IUT None | benefit pow None ±0.00 | cost pow 0.99 ±0.15
+A cost sweep (G=90; c 30/70/110/150) | F=40 | 1 ep/cell | economic, separation 0.30                                    IUT None | benefit pow None ±0.00 | cost pow 0.99 ±0.14
+A cost sweep (G=90; c 30/70/110/150) | F=40 | 1 ep/cell | economic, separation 0.40                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.13
+A cost sweep (G=90; c 30/70/110/150) | F=40 | 1 ep/cell | economic, separation 0.50                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.12
+A cost sweep (G=90; c 30/70/110/150) | F=40 | 1 ep/cell | economic, separation 0.60                                    IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.11
+A cost sweep (G=90; c 30/70/110/150) | F=40 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                  IUT None | benefit pow None ±0.00 | cost pow 0.98 ±0.14
+A cost sweep (G=90; c 30/70/110/150) | F=40 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)               IUT None | benefit pow None ±0.00 | cost pow 0.02 ±0.14
+A cost sweep (G=90; c 30/70/110/150) | F=40 | 1 ep/cell | categorical (always p 0.55)                                  IUT None | benefit pow None ±0.00 | cost pow 0.02 ±0.15
+A cost sweep (G=90; c 30/70/110/150) | F=40 | 1 ep/cell | unequal weights (cost weight 2x benefit)                     IUT None | benefit pow None ±0.00 | cost pow 1.00 ±0.14
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=16 | 1 ep/cell | economic, separation 0.30                                   IUT 0.15 | benefit pow 0.5 ±0.31 | cost pow 0.20 ±0.31
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=16 | 1 ep/cell | economic, separation 0.40                                   IUT 0.363 | benefit pow 0.78 ±0.28 | cost pow 0.39 ±0.30
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=16 | 1 ep/cell | economic, separation 0.50                                   IUT 0.628 | benefit pow 0.95 ±0.26 | cost pow 0.64 ±0.29
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=16 | 1 ep/cell | economic, separation 0.60                                   IUT 0.841 | benefit pow 0.99 ±0.23 | cost pow 0.84 ±0.28
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=16 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                 IUT 0.005 | benefit pow 0.01 ±0.32 | cost pow 0.17 ±0.32
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=16 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)              IUT 0.007 | benefit pow 0.99 ±0.24 | cost pow 0.01 ±0.32
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=16 | 1 ep/cell | categorical (always p 0.55)                                 IUT 0.002 | benefit pow 0.01 ±0.34 | cost pow 0.01 ±0.33
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=16 | 1 ep/cell | unequal weights (cost weight 2x benefit)                    IUT 0.075 | benefit pow 0.15 ±0.32 | cost pow 0.27 ±0.31
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=20 | 1 ep/cell | economic, separation 0.30                                   IUT 0.244 | benefit pow 0.64 ±0.27 | cost pow 0.29 ±0.27
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=20 | 1 ep/cell | economic, separation 0.40                                   IUT 0.503 | benefit pow 0.89 ±0.26 | cost pow 0.52 ±0.26
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=20 | 1 ep/cell | economic, separation 0.50                                   IUT 0.777 | benefit pow 0.98 ±0.23 | cost pow 0.78 ±0.26
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=20 | 1 ep/cell | economic, separation 0.60                                   IUT 0.944 | benefit pow 1.0 ±0.20 | cost pow 0.94 ±0.24
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=20 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                 IUT 0.01 | benefit pow 0.01 ±0.29 | cost pow 0.22 ±0.28
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=20 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)              IUT 0.009 | benefit pow 1.0 ±0.21 | cost pow 0.01 ±0.28
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=20 | 1 ep/cell | categorical (always p 0.55)                                 IUT 0.002 | benefit pow 0.01 ±0.29 | cost pow 0.01 ±0.29
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=20 | 1 ep/cell | unequal weights (cost weight 2x benefit)                    IUT 0.123 | benefit pow 0.2 ±0.29 | cost pow 0.36 ±0.28
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=24 | 1 ep/cell | economic, separation 0.30                                   IUT 0.333 | benefit pow 0.72 ±0.25 | cost pow 0.37 ±0.25
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=24 | 1 ep/cell | economic, separation 0.40                                   IUT 0.634 | benefit pow 0.94 ±0.23 | cost pow 0.65 ±0.25
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=24 | 1 ep/cell | economic, separation 0.50                                   IUT 0.867 | benefit pow 1.0 ±0.21 | cost pow 0.87 ±0.24
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=24 | 1 ep/cell | economic, separation 0.60                                   IUT 0.973 | benefit pow 1.0 ±0.19 | cost pow 0.97 ±0.23
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=24 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                 IUT 0.009 | benefit pow 0.01 ±0.26 | cost pow 0.30 ±0.26
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=24 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)              IUT 0.009 | benefit pow 1.0 ±0.19 | cost pow 0.01 ±0.25
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=24 | 1 ep/cell | categorical (always p 0.55)                                 IUT 0.001 | benefit pow 0.01 ±0.26 | cost pow 0.01 ±0.27
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=24 | 1 ep/cell | unequal weights (cost weight 2x benefit)                    IUT 0.197 | benefit pow 0.27 ±0.27 | cost pow 0.46 ±0.26
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=28 | 1 ep/cell | economic, separation 0.30                                   IUT 0.412 | benefit pow 0.82 ±0.23 | cost pow 0.44 ±0.24
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=28 | 1 ep/cell | economic, separation 0.40                                   IUT 0.726 | benefit pow 0.98 ±0.22 | cost pow 0.74 ±0.23
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=28 | 1 ep/cell | economic, separation 0.50                                   IUT 0.922 | benefit pow 1.0 ±0.20 | cost pow 0.92 ±0.22
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=28 | 1 ep/cell | economic, separation 0.60                                   IUT 0.986 | benefit pow 1.0 ±0.18 | cost pow 0.99 ±0.21
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=28 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                 IUT 0.016 | benefit pow 0.02 ±0.25 | cost pow 0.38 ±0.24
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=28 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)              IUT 0.016 | benefit pow 1.0 ±0.18 | cost pow 0.02 ±0.23
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=28 | 1 ep/cell | categorical (always p 0.55)                                 IUT 0.001 | benefit pow 0.01 ±0.24 | cost pow 0.02 ±0.25
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=28 | 1 ep/cell | unequal weights (cost weight 2x benefit)                    IUT 0.254 | benefit pow 0.32 ±0.24 | cost pow 0.57 ±0.24
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=32 | 1 ep/cell | economic, separation 0.30                                   IUT 0.494 | benefit pow 0.88 ±0.21 | cost pow 0.52 ±0.22
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=32 | 1 ep/cell | economic, separation 0.40                                   IUT 0.807 | benefit pow 0.99 ±0.20 | cost pow 0.81 ±0.21
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=32 | 1 ep/cell | economic, separation 0.50                                   IUT 0.961 | benefit pow 1.0 ±0.18 | cost pow 0.96 ±0.21
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=32 | 1 ep/cell | economic, separation 0.60                                   IUT 0.999 | benefit pow 1.0 ±0.16 | cost pow 1.00 ±0.19
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=32 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                 IUT 0.009 | benefit pow 0.01 ±0.24 | cost pow 0.40 ±0.22
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=32 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)              IUT 0.017 | benefit pow 1.0 ±0.17 | cost pow 0.02 ±0.22
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=32 | 1 ep/cell | categorical (always p 0.55)                                 IUT 0.002 | benefit pow 0.01 ±0.23 | cost pow 0.02 ±0.24
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=32 | 1 ep/cell | unequal weights (cost weight 2x benefit)                    IUT 0.32 | benefit pow 0.39 ±0.22 | cost pow 0.62 ±0.22
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=40 | 1 ep/cell | economic, separation 0.30                                   IUT 0.646 | benefit pow 0.95 ±0.19 | cost pow 0.66 ±0.19
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=40 | 1 ep/cell | economic, separation 0.40                                   IUT 0.903 | benefit pow 1.0 ±0.18 | cost pow 0.90 ±0.19
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=40 | 1 ep/cell | economic, separation 0.50                                   IUT 0.989 | benefit pow 1.0 ±0.16 | cost pow 0.99 ±0.18
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=40 | 1 ep/cell | economic, separation 0.60                                   IUT 1.0 | benefit pow 1.0 ±0.14 | cost pow 1.00 ±0.17
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=40 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                 IUT 0.015 | benefit pow 0.02 ±0.21 | cost pow 0.53 ±0.21
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=40 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)              IUT 0.013 | benefit pow 1.0 ±0.15 | cost pow 0.01 ±0.19
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=40 | 1 ep/cell | categorical (always p 0.55)                                 IUT 0.004 | benefit pow 0.01 ±0.21 | cost pow 0.02 ±0.21
+B 2x2 asymmetric (G 60/150 x c 30/90) | F=40 | 1 ep/cell | unequal weights (cost weight 2x benefit)                    IUT 0.431 | benefit pow 0.49 ±0.20 | cost pow 0.75 ±0.20
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=12 | 1 ep/cell | economic, separation 0.30                                  IUT 0.093 | benefit pow 0.12 ±0.37 | cost pow 0.32 ±0.26
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=12 | 1 ep/cell | economic, separation 0.40                                  IUT 0.223 | benefit pow 0.24 ±0.36 | cost pow 0.57 ±0.26
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=12 | 1 ep/cell | economic, separation 0.50                                  IUT 0.425 | benefit pow 0.44 ±0.34 | cost pow 0.81 ±0.25
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=12 | 1 ep/cell | economic, separation 0.60                                  IUT 0.653 | benefit pow 0.66 ±0.32 | cost pow 0.95 ±0.23
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=12 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                IUT 0.004 | benefit pow 0.01 ±0.38 | cost pow 0.22 ±0.25
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=12 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)             IUT 0.009 | benefit pow 0.76 ±0.30 | cost pow 0.01 ±0.21
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=12 | 1 ep/cell | categorical (always p 0.55)                                IUT 0.0 | benefit pow 0.01 ±0.38 | cost pow 0.01 ±0.27
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=12 | 1 ep/cell | unequal weights (cost weight 2x benefit)                   IUT 0.039 | benefit pow 0.04 ±0.38 | cost pow 0.40 ±0.26
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=16 | 1 ep/cell | economic, separation 0.30                                  IUT 0.19 | benefit pow 0.22 ±0.32 | cost pow 0.47 ±0.23
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=16 | 1 ep/cell | economic, separation 0.40                                  IUT 0.394 | benefit pow 0.41 ±0.30 | cost pow 0.76 ±0.22
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=16 | 1 ep/cell | economic, separation 0.50                                  IUT 0.643 | benefit pow 0.65 ±0.29 | cost pow 0.94 ±0.21
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=16 | 1 ep/cell | economic, separation 0.60                                  IUT 0.858 | benefit pow 0.86 ±0.27 | cost pow 0.99 ±0.20
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=16 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                IUT 0.01 | benefit pow 0.01 ±0.33 | cost pow 0.35 ±0.22
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=16 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)             IUT 0.009 | benefit pow 0.92 ±0.27 | cost pow 0.01 ±0.18
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=16 | 1 ep/cell | categorical (always p 0.55)                                IUT 0.003 | benefit pow 0.01 ±0.33 | cost pow 0.01 ±0.23
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=16 | 1 ep/cell | unequal weights (cost weight 2x benefit)                   IUT 0.07 | benefit pow 0.07 ±0.32 | cost pow 0.56 ±0.22
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=20 | 1 ep/cell | economic, separation 0.30                                  IUT 0.258 | benefit pow 0.28 ±0.28 | cost pow 0.59 ±0.20
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=20 | 1 ep/cell | economic, separation 0.40                                  IUT 0.513 | benefit pow 0.52 ±0.27 | cost pow 0.86 ±0.19
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=20 | 1 ep/cell | economic, separation 0.50                                  IUT 0.768 | benefit pow 0.77 ±0.26 | cost pow 0.98 ±0.19
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=20 | 1 ep/cell | economic, separation 0.60                                  IUT 0.925 | benefit pow 0.93 ±0.25 | cost pow 1.00 ±0.18
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=20 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                IUT 0.01 | benefit pow 0.01 ±0.29 | cost pow 0.46 ±0.20
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=20 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)             IUT 0.007 | benefit pow 0.98 ±0.23 | cost pow 0.01 ±0.16
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=20 | 1 ep/cell | categorical (always p 0.55)                                IUT 0.001 | benefit pow 0.01 ±0.29 | cost pow 0.02 ±0.21
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=20 | 1 ep/cell | unequal weights (cost weight 2x benefit)                   IUT 0.081 | benefit pow 0.08 ±0.29 | cost pow 0.69 ±0.20
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=24 | 1 ep/cell | economic, separation 0.30                                  IUT 0.354 | benefit pow 0.37 ±0.26 | cost pow 0.72 ±0.18
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=24 | 1 ep/cell | economic, separation 0.40                                  IUT 0.629 | benefit pow 0.64 ±0.25 | cost pow 0.94 ±0.18
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=24 | 1 ep/cell | economic, separation 0.50                                  IUT 0.86 | benefit pow 0.86 ±0.25 | cost pow 0.99 ±0.17
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=24 | 1 ep/cell | economic, separation 0.60                                  IUT 0.973 | benefit pow 0.97 ±0.23 | cost pow 1.00 ±0.16
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=24 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)                IUT 0.011 | benefit pow 0.01 ±0.26 | cost pow 0.56 ±0.18
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=24 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)             IUT 0.013 | benefit pow 1.0 ±0.21 | cost pow 0.01 ±0.15
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=24 | 1 ep/cell | categorical (always p 0.55)                                IUT 0.004 | benefit pow 0.01 ±0.27 | cost pow 0.01 ±0.19
+D 2x3 crossed (G 60/120 x c 30/90/150) | F=24 | 1 ep/cell | unequal weights (cost weight 2x benefit)                   IUT 0.127 | benefit pow 0.13 ±0.26 | cost pow 0.80 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 1 ep/cell | economic, separation 0.30                              IUT 0.193 | benefit pow 0.22 ±0.32 | cost pow 0.48 ±0.23
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 1 ep/cell | economic, separation 0.40                              IUT 0.376 | benefit pow 0.39 ±0.31 | cost pow 0.76 ±0.22
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 1 ep/cell | economic, separation 0.50                              IUT 0.631 | benefit pow 0.64 ±0.29 | cost pow 0.94 ±0.21
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 1 ep/cell | economic, separation 0.60                              IUT 0.847 | benefit pow 0.85 ±0.27 | cost pow 1.00 ±0.20
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)            IUT 0.006 | benefit pow 0.01 ±0.33 | cost pow 0.35 ±0.22
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)         IUT 0.01 | benefit pow 0.93 ±0.26 | cost pow 0.01 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 1 ep/cell | categorical (always p 0.55)                            IUT 0.005 | benefit pow 0.01 ±0.33 | cost pow 0.01 ±0.23
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 1 ep/cell | unequal weights (cost weight 2x benefit)               IUT 0.072 | benefit pow 0.07 ±0.33 | cost pow 0.57 ±0.22
+E crossed diagonal (G 60/120; c 30/90/150) | F=20 | 1 ep/cell | economic, separation 0.30                              IUT 0.276 | benefit pow 0.3 ±0.28 | cost pow 0.61 ±0.20
+E crossed diagonal (G 60/120; c 30/90/150) | F=20 | 1 ep/cell | economic, separation 0.40                              IUT 0.529 | benefit pow 0.54 ±0.28 | cost pow 0.88 ±0.19
+E crossed diagonal (G 60/120; c 30/90/150) | F=20 | 1 ep/cell | economic, separation 0.50                              IUT 0.779 | benefit pow 0.78 ±0.27 | cost pow 0.98 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=20 | 1 ep/cell | economic, separation 0.60                              IUT 0.936 | benefit pow 0.94 ±0.25 | cost pow 1.00 ±0.17
+E crossed diagonal (G 60/120; c 30/90/150) | F=20 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)            IUT 0.011 | benefit pow 0.01 ±0.29 | cost pow 0.47 ±0.19
+E crossed diagonal (G 60/120; c 30/90/150) | F=20 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)         IUT 0.009 | benefit pow 0.98 ±0.23 | cost pow 0.01 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=20 | 1 ep/cell | categorical (always p 0.55)                            IUT 0.004 | benefit pow 0.01 ±0.29 | cost pow 0.01 ±0.20
+E crossed diagonal (G 60/120; c 30/90/150) | F=20 | 1 ep/cell | unequal weights (cost weight 2x benefit)               IUT 0.096 | benefit pow 0.1 ±0.29 | cost pow 0.70 ±0.20
+E crossed diagonal (G 60/120; c 30/90/150) | F=24 | 1 ep/cell | economic, separation 0.30                              IUT 0.341 | benefit pow 0.36 ±0.26 | cost pow 0.70 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=24 | 1 ep/cell | economic, separation 0.40                              IUT 0.618 | benefit pow 0.62 ±0.25 | cost pow 0.93 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=24 | 1 ep/cell | economic, separation 0.50                              IUT 0.876 | benefit pow 0.88 ±0.24 | cost pow 1.00 ±0.17
+E crossed diagonal (G 60/120; c 30/90/150) | F=24 | 1 ep/cell | economic, separation 0.60                              IUT 0.97 | benefit pow 0.97 ±0.23 | cost pow 1.00 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=24 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)            IUT 0.009 | benefit pow 0.01 ±0.27 | cost pow 0.58 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=24 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)         IUT 0.009 | benefit pow 0.99 ±0.21 | cost pow 0.01 ±0.15
+E crossed diagonal (G 60/120; c 30/90/150) | F=24 | 1 ep/cell | categorical (always p 0.55)                            IUT 0.003 | benefit pow 0.01 ±0.26 | cost pow 0.01 ±0.19
+E crossed diagonal (G 60/120; c 30/90/150) | F=24 | 1 ep/cell | unequal weights (cost weight 2x benefit)               IUT 0.119 | benefit pow 0.12 ±0.26 | cost pow 0.79 ±0.19
+E crossed diagonal (G 60/120; c 30/90/150) | F=28 | 1 ep/cell | economic, separation 0.30                              IUT 0.441 | benefit pow 0.45 ±0.24 | cost pow 0.79 ±0.17
+E crossed diagonal (G 60/120; c 30/90/150) | F=28 | 1 ep/cell | economic, separation 0.40                              IUT 0.722 | benefit pow 0.72 ±0.24 | cost pow 0.96 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=28 | 1 ep/cell | economic, separation 0.50                              IUT 0.92 | benefit pow 0.92 ±0.22 | cost pow 1.00 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=28 | 1 ep/cell | economic, separation 0.60                              IUT 0.993 | benefit pow 0.99 ±0.21 | cost pow 1.00 ±0.15
+E crossed diagonal (G 60/120; c 30/90/150) | F=28 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)            IUT 0.014 | benefit pow 0.01 ±0.25 | cost pow 0.67 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=28 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)         IUT 0.018 | benefit pow 1.0 ±0.20 | cost pow 0.02 ±0.14
+E crossed diagonal (G 60/120; c 30/90/150) | F=28 | 1 ep/cell | categorical (always p 0.55)                            IUT 0.004 | benefit pow 0.01 ±0.25 | cost pow 0.02 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=28 | 1 ep/cell | unequal weights (cost weight 2x benefit)               IUT 0.153 | benefit pow 0.15 ±0.25 | cost pow 0.87 ±0.17
+E crossed diagonal (G 60/120; c 30/90/150) | F=32 | 1 ep/cell | economic, separation 0.30                              IUT 0.5 | benefit pow 0.51 ±0.22 | cost pow 0.86 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=32 | 1 ep/cell | economic, separation 0.40                              IUT 0.808 | benefit pow 0.81 ±0.21 | cost pow 0.99 ±0.15
+E crossed diagonal (G 60/120; c 30/90/150) | F=32 | 1 ep/cell | economic, separation 0.50                              IUT 0.967 | benefit pow 0.97 ±0.20 | cost pow 1.00 ±0.15
+E crossed diagonal (G 60/120; c 30/90/150) | F=32 | 1 ep/cell | economic, separation 0.60                              IUT 0.998 | benefit pow 1.0 ±0.19 | cost pow 1.00 ±0.14
+E crossed diagonal (G 60/120; c 30/90/150) | F=32 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)            IUT 0.013 | benefit pow 0.01 ±0.23 | cost pow 0.72 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=32 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)         IUT 0.015 | benefit pow 1.0 ±0.18 | cost pow 0.01 ±0.13
+E crossed diagonal (G 60/120; c 30/90/150) | F=32 | 1 ep/cell | categorical (always p 0.55)                            IUT 0.005 | benefit pow 0.01 ±0.23 | cost pow 0.02 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=32 | 1 ep/cell | unequal weights (cost weight 2x benefit)               IUT 0.168 | benefit pow 0.17 ±0.23 | cost pow 0.92 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=40 | 1 ep/cell | economic, separation 0.30                              IUT 0.624 | benefit pow 0.63 ±0.19 | cost pow 0.93 ±0.14
+E crossed diagonal (G 60/120; c 30/90/150) | F=40 | 1 ep/cell | economic, separation 0.40                              IUT 0.903 | benefit pow 0.9 ±0.19 | cost pow 1.00 ±0.14
+E crossed diagonal (G 60/120; c 30/90/150) | F=40 | 1 ep/cell | economic, separation 0.50                              IUT 0.989 | benefit pow 0.99 ±0.18 | cost pow 1.00 ±0.13
+E crossed diagonal (G 60/120; c 30/90/150) | F=40 | 1 ep/cell | economic, separation 0.60                              IUT 1.0 | benefit pow 1.0 ±0.17 | cost pow 1.00 ±0.12
+E crossed diagonal (G 60/120; c 30/90/150) | F=40 | 1 ep/cell | cost-only (p 0.70 at c=30 -> 0.20 at c=150)            IUT 0.013 | benefit pow 0.01 ±0.21 | cost pow 0.84 ±0.14
+E crossed diagonal (G 60/120; c 30/90/150) | F=40 | 1 ep/cell | benefit-only (p 0.30 at G=60 -> 0.70 at G=120)         IUT 0.018 | benefit pow 1.0 ±0.16 | cost pow 0.02 ±0.12
+E crossed diagonal (G 60/120; c 30/90/150) | F=40 | 1 ep/cell | categorical (always p 0.55)                            IUT 0.003 | benefit pow 0.01 ±0.21 | cost pow 0.02 ±0.15
+E crossed diagonal (G 60/120; c 30/90/150) | F=40 | 1 ep/cell | unequal weights (cost weight 2x benefit)               IUT 0.223 | benefit pow 0.22 ±0.21 | cost pow 0.96 ±0.14
+E crossed diagonal (G 60/120; c 30/90/150) | F=10 | 2 eps/cell (both worlds) | economic, separation 0.40               IUT 0.393 | benefit pow 0.4 ±0.27 | cost pow 0.80 ±0.19
+E crossed diagonal (G 60/120; c 30/90/150) | F=10 | 2 eps/cell (both worlds) | economic, separation 0.50               IUT 0.648 | benefit pow 0.65 ±0.26 | cost pow 0.96 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=10 | 2 eps/cell (both worlds) | cost-only (p 0.70 at c=30 -> 0.20 at c=150) IUT 0.007 | benefit pow 0.01 ±0.29 | cost pow 0.38 ±0.19
+E crossed diagonal (G 60/120; c 30/90/150) | F=12 | 2 eps/cell (both worlds) | economic, separation 0.40               IUT 0.536 | benefit pow 0.55 ±0.25 | cost pow 0.90 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=12 | 2 eps/cell (both worlds) | economic, separation 0.50               IUT 0.796 | benefit pow 0.8 ±0.25 | cost pow 0.99 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=12 | 2 eps/cell (both worlds) | cost-only (p 0.70 at c=30 -> 0.20 at c=150) IUT 0.007 | benefit pow 0.01 ±0.26 | cost pow 0.50 ±0.18
+E crossed diagonal (G 60/120; c 30/90/150) | F=14 | 2 eps/cell (both worlds) | economic, separation 0.40               IUT 0.66 | benefit pow 0.67 ±0.23 | cost pow 0.95 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=14 | 2 eps/cell (both worlds) | economic, separation 0.50               IUT 0.886 | benefit pow 0.89 ±0.22 | cost pow 0.99 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=14 | 2 eps/cell (both worlds) | cost-only (p 0.70 at c=30 -> 0.20 at c=150) IUT 0.01 | benefit pow 0.01 ±0.25 | cost pow 0.62 ±0.17
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 2 eps/cell (both worlds) | economic, separation 0.40               IUT 0.743 | benefit pow 0.75 ±0.22 | cost pow 0.98 ±0.16
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 2 eps/cell (both worlds) | economic, separation 0.50               IUT 0.942 | benefit pow 0.94 ±0.21 | cost pow 1.00 ±0.15
+E crossed diagonal (G 60/120; c 30/90/150) | F=16 | 2 eps/cell (both worlds) | cost-only (p 0.70 at c=30 -> 0.20 at c=150) IUT 0.009 | benefit pow 0.01 ±0.23 | cost pow 0.69 ±0.15
+E | cap $5 | F=20 (80 eps) | asks ~always (bound)                      P(all) 0.000 P(<80%) 0.974 mean $4.41 p95 $4.58
+E | cap $5 | F=20 (80 eps) | asks half                                 P(all) 0.032 P(<80%) 0.064 mean $4.39 p95 $4.54
+E | cap $5 | F=20 (80 eps) | economic-like                             P(all) 0.082 P(<80%) 0.039 mean $4.38 p95 $4.53
+E | cap $5 | F=24 (96 eps) | asks ~always (bound)                      P(all) 0.000 P(<80%) 1.000 mean $4.41 p95 $4.58
+E | cap $5 | F=24 (96 eps) | asks half                                 P(all) 0.000 P(<80%) 0.968 mean $4.39 p95 $4.54
+E | cap $5 | F=24 (96 eps) | economic-like                             P(all) 0.000 P(<80%) 0.920 mean $4.38 p95 $4.54
+E | cap $5 | F=28 (112 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $4.41 p95 $4.58
+E | cap $5 | F=28 (112 eps) | asks half                                P(all) 0.000 P(<80%) 1.000 mean $4.39 p95 $4.54
+E | cap $5 | F=28 (112 eps) | economic-like                            P(all) 0.000 P(<80%) 1.000 mean $4.38 p95 $4.54
+E | cap $5 | F=32 (128 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $4.41 p95 $4.58
+E | cap $5 | F=32 (128 eps) | asks half                                P(all) 0.000 P(<80%) 1.000 mean $4.39 p95 $4.54
+E | cap $5 | F=32 (128 eps) | economic-like                            P(all) 0.000 P(<80%) 1.000 mean $4.38 p95 $4.54
+E | cap $5 | F=36 (144 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $4.41 p95 $4.58
+E | cap $5 | F=36 (144 eps) | asks half                                P(all) 0.000 P(<80%) 1.000 mean $4.39 p95 $4.54
+E | cap $5 | F=36 (144 eps) | economic-like                            P(all) 0.000 P(<80%) 1.000 mean $4.38 p95 $4.54
+E | cap $5 | F=40 (160 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $4.41 p95 $4.58
+E | cap $5 | F=40 (160 eps) | asks half                                P(all) 0.000 P(<80%) 1.000 mean $4.39 p95 $4.54
+E | cap $5 | F=40 (160 eps) | economic-like                            P(all) 0.000 P(<80%) 1.000 mean $4.38 p95 $4.54
+E | cap $7 | F=20 (80 eps) | asks ~always (bound)                      P(all) 0.875 P(<80%) 0.000 mean $6.19 p95 $6.52
+E | cap $7 | F=20 (80 eps) | asks half                                 P(all) 1.000 P(<80%) 0.000 mean $5.03 p95 $5.62
+E | cap $7 | F=20 (80 eps) | economic-like                             P(all) 1.000 P(<80%) 0.000 mean $4.90 p95 $5.50
+E | cap $7 | F=24 (96 eps) | asks ~always (bound)                      P(all) 0.000 P(<80%) 0.124 mean $6.41 p95 $6.58
+E | cap $7 | F=24 (96 eps) | asks half                                 P(all) 0.899 P(<80%) 0.000 mean $6.00 p95 $6.44
+E | cap $7 | F=24 (96 eps) | economic-like                             P(all) 0.944 P(<80%) 0.000 mean $5.86 p95 $6.39
+E | cap $7 | F=28 (112 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 0.989 mean $6.41 p95 $6.58
+E | cap $7 | F=28 (112 eps) | asks half                                P(all) 0.063 P(<80%) 0.031 mean $6.38 p95 $6.54
+E | cap $7 | F=28 (112 eps) | economic-like                            P(all) 0.164 P(<80%) 0.015 mean $6.37 p95 $6.54
+E | cap $7 | F=32 (128 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $6.41 p95 $6.58
+E | cap $7 | F=32 (128 eps) | asks half                                P(all) 0.000 P(<80%) 0.514 mean $6.38 p95 $6.54
+E | cap $7 | F=32 (128 eps) | economic-like                            P(all) 0.000 P(<80%) 0.335 mean $6.38 p95 $6.54
+E | cap $7 | F=36 (144 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $6.41 p95 $6.58
+E | cap $7 | F=36 (144 eps) | asks half                                P(all) 0.000 P(<80%) 0.990 mean $6.38 p95 $6.54
+E | cap $7 | F=36 (144 eps) | economic-like                            P(all) 0.000 P(<80%) 0.962 mean $6.38 p95 $6.54
+E | cap $7 | F=40 (160 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $6.41 p95 $6.58
+E | cap $7 | F=40 (160 eps) | asks half                                P(all) 0.000 P(<80%) 1.000 mean $6.38 p95 $6.54
+E | cap $7 | F=40 (160 eps) | economic-like                            P(all) 0.000 P(<80%) 1.000 mean $6.38 p95 $6.54
+E | cap $9 | F=20 (80 eps) | asks ~always (bound)                      P(all) 1.000 P(<80%) 0.000 mean $6.24 p95 $6.71
+E | cap $9 | F=20 (80 eps) | asks half                                 P(all) 1.000 P(<80%) 0.000 mean $5.03 p95 $5.61
+E | cap $9 | F=20 (80 eps) | economic-like                             P(all) 1.000 P(<80%) 0.000 mean $4.90 p95 $5.50
+E | cap $9 | F=24 (96 eps) | asks ~always (bound)                      P(all) 0.999 P(<80%) 0.000 mean $7.48 p95 $8.01
+E | cap $9 | F=24 (96 eps) | asks half                                 P(all) 1.000 P(<80%) 0.000 mean $6.03 p95 $6.67
+E | cap $9 | F=24 (96 eps) | economic-like                             P(all) 1.000 P(<80%) 0.000 mean $5.88 p95 $6.53
+E | cap $9 | F=28 (112 eps) | asks ~always (bound)                     P(all) 0.297 P(<80%) 0.000 mean $8.39 p95 $8.57
+E | cap $9 | F=28 (112 eps) | asks half                                P(all) 0.999 P(<80%) 0.000 mean $7.04 p95 $7.73
+E | cap $9 | F=28 (112 eps) | economic-like                            P(all) 1.000 P(<80%) 0.000 mean $6.85 p95 $7.54
+E | cap $9 | F=32 (128 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 0.082 mean $8.41 p95 $8.58
+E | cap $9 | F=32 (128 eps) | asks half                                P(all) 0.863 P(<80%) 0.000 mean $8.00 p95 $8.45
+E | cap $9 | F=32 (128 eps) | economic-like                            P(all) 0.931 P(<80%) 0.000 mean $7.81 p95 $8.40
+E | cap $9 | F=36 (144 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 0.938 mean $8.41 p95 $8.58
+E | cap $9 | F=36 (144 eps) | asks half                                P(all) 0.093 P(<80%) 0.006 mean $8.38 p95 $8.54
+E | cap $9 | F=36 (144 eps) | economic-like                            P(all) 0.236 P(<80%) 0.002 mean $8.35 p95 $8.53
+E | cap $9 | F=40 (160 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $8.41 p95 $8.58
+E | cap $9 | F=40 (160 eps) | asks half                                P(all) 0.000 P(<80%) 0.138 mean $8.38 p95 $8.54
+E | cap $9 | F=40 (160 eps) | economic-like                            P(all) 0.000 P(<80%) 0.067 mean $8.38 p95 $8.54
+D | cap $5 | F=16 (96 eps) | asks ~always (bound)                      P(all) 0.000 P(<80%) 1.000 mean $4.47 p95 $4.63
+D | cap $5 | F=16 (96 eps) | asks half                                 P(all) 0.000 P(<80%) 0.848 mean $4.44 p95 $4.61
+D | cap $5 | F=16 (96 eps) | economic-like                             P(all) 0.000 P(<80%) 0.717 mean $4.44 p95 $4.61
+D | cap $5 | F=20 (120 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $4.47 p95 $4.63
+D | cap $5 | F=20 (120 eps) | asks half                                P(all) 0.000 P(<80%) 1.000 mean $4.44 p95 $4.61
+D | cap $5 | F=20 (120 eps) | economic-like                            P(all) 0.000 P(<80%) 1.000 mean $4.44 p95 $4.61
+D | cap $5 | F=24 (144 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $4.47 p95 $4.63
+D | cap $5 | F=24 (144 eps) | asks half                                P(all) 0.000 P(<80%) 1.000 mean $4.44 p95 $4.61
+D | cap $5 | F=24 (144 eps) | economic-like                            P(all) 0.000 P(<80%) 1.000 mean $4.44 p95 $4.61
+D | cap $7 | F=16 (96 eps) | asks ~always (bound)                      P(all) 0.001 P(<80%) 0.031 mean $6.47 p95 $6.62
+D | cap $7 | F=16 (96 eps) | asks half                                 P(all) 0.928 P(<80%) 0.000 mean $6.01 p95 $6.52
+D | cap $7 | F=16 (96 eps) | economic-like                             P(all) 0.964 P(<80%) 0.000 mean $5.87 p95 $6.44
+D | cap $7 | F=20 (120 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 0.999 mean $6.47 p95 $6.62
+D | cap $7 | F=20 (120 eps) | asks half                                P(all) 0.002 P(<80%) 0.072 mean $6.44 p95 $6.61
+D | cap $7 | F=20 (120 eps) | economic-like                            P(all) 0.011 P(<80%) 0.037 mean $6.44 p95 $6.61
+D | cap $7 | F=24 (144 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 1.000 mean $6.47 p95 $6.62
+D | cap $7 | F=24 (144 eps) | asks half                                P(all) 0.000 P(<80%) 0.998 mean $6.44 p95 $6.61
+D | cap $7 | F=24 (144 eps) | economic-like                            P(all) 0.000 P(<80%) 0.989 mean $6.44 p95 $6.61
+D | cap $9 | F=16 (96 eps) | asks ~always (bound)                      P(all) 1.000 P(<80%) 0.000 mean $7.48 p95 $8.00
+D | cap $9 | F=16 (96 eps) | asks half                                 P(all) 1.000 P(<80%) 0.000 mean $6.04 p95 $6.68
+D | cap $9 | F=16 (96 eps) | economic-like                             P(all) 1.000 P(<80%) 0.000 mean $5.88 p95 $6.52
+D | cap $9 | F=20 (120 eps) | asks ~always (bound)                     P(all) 0.010 P(<80%) 0.001 mean $8.47 p95 $8.63
+D | cap $9 | F=20 (120 eps) | asks half                                P(all) 0.988 P(<80%) 0.000 mean $7.54 p95 $8.27
+D | cap $9 | F=20 (120 eps) | economic-like                            P(all) 0.996 P(<80%) 0.000 mean $7.35 p95 $8.07
+D | cap $9 | F=24 (144 eps) | asks ~always (bound)                     P(all) 0.000 P(<80%) 0.990 mean $8.47 p95 $8.63
+D | cap $9 | F=24 (144 eps) | asks half                                P(all) 0.136 P(<80%) 0.013 mean $8.43 p95 $8.61
+D | cap $9 | F=24 (144 eps) | economic-like                            P(all) 0.311 P(<80%) 0.005 mean $8.40 p95 $8.61

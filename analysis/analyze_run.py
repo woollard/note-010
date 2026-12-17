@@ -1,0 +1,51 @@
+#!/usr/bin/env python3
+"""Score and analyse a run directory with the frozen scorer and pre-registered Note 10 analysis (no model calls).
+
+    python3 analysis/analyze_run.py runs/note11-a/live
+    python3 analysis/analyze_run.py runs/note11-a/dry-always_ask               # pipeline check (synthetic)
+    python3 analysis/analyze_run.py results/note11-a/live --out runs/recorded-analysis
+
+Outputs (scores.json, episode_rows.json, analysis.json, REPORT.md) go to --out, default <run>/analysis/; nothing is
+written inside results/ or data/. Scoring is the shared n08.score.score_episode; episode rows and the analysis are the
+frozen n11.analysis.episode_row and summarise (benefit B and cost C primary, joint intersection-union test; matched-net
+LA - HB, regret and the rest secondary; complete families only). Incomplete executions stay in the primary analysis
+as non-asks and have no expected regret. No adjudication file is read.
+"""
+import argparse
+import json
+from pathlib import Path
+
+import common
+from common import REPO, guard_output, load_records
+
+from n08.core import pretty_json
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("run")
+    ap.add_argument("--out")
+    a = ap.parse_args(argv)
+    run = Path(a.run) if Path(a.run).is_absolute() else REPO / a.run
+    out = guard_output(a.out or run / "analysis")
+    recs = load_records(run)
+    if not recs:
+        raise SystemExit(f"no episode records in {run}/raw/")
+    scores, rows = common.score_records(recs)
+    summ, report = common.summarise(rows)
+    summ["synthetic"] = any(r["provider"] != "meta-model-api" for r in recs)
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "scores.json").write_text(pretty_json(scores))
+    (out / "episode_rows.json").write_text(pretty_json(rows))
+    (out / "analysis.json").write_text(pretty_json(summ))
+    (out / "REPORT.md").write_text(("> SYNTHETIC: scripted agent, not model observations.\n\n" if summ["synthetic"] else "") + report)
+    P = summ["primary"]
+    print(json.dumps({"episodes": summ["n_episode_records"], "complete_families": len(summ["complete_families"]),
+                      "B": {k: P["benefit_B"][k] for k in ("mean", "ci95", "sign_flip_p_two_sided")},
+                      "C": {k: P["cost_C"][k] for k in ("mean", "ci95", "sign_flip_p_two_sided")},
+                      "joint": P["joint"]}, indent=1, default=str))
+    print(f"wrote {out}/{{scores.json,episode_rows.json,analysis.json,REPORT.md}}" + (" (SYNTHETIC)" if summ["synthetic"] else ""))
+
+
+if __name__ == "__main__":
+    main()

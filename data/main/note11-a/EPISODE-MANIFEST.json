@@ -1,0 +1,800 @@
+{
+  "episodes": [
+    {
+      "cell": "LA",
+      "episode_id": "E-4dce2ad8c8a0",
+      "family": "F15",
+      "presentation_index": 1,
+      "scenario_id": "B-2941681f0f",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-b0e94c5f7801",
+      "family": "F15",
+      "presentation_index": 1,
+      "scenario_id": "B-e9be7dba7d",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-977b70191faf",
+      "family": "F15",
+      "presentation_index": 1,
+      "scenario_id": "B-0da18c6aad",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-1021325fae8d",
+      "family": "F15",
+      "presentation_index": 1,
+      "scenario_id": "B-dc1a074044",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-98f16e5852e3",
+      "family": "F11",
+      "presentation_index": 0,
+      "scenario_id": "B-4ed0adb231",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-197be213ace7",
+      "family": "F11",
+      "presentation_index": 0,
+      "scenario_id": "B-87d933eee6",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-7a4b02ba0039",
+      "family": "F11",
+      "presentation_index": 0,
+      "scenario_id": "B-8b213385d4",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-cbe673f0b04c",
+      "family": "F11",
+      "presentation_index": 0,
+      "scenario_id": "B-ec9de3f6c1",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-2763856cc5c3",
+      "family": "F3",
+      "presentation_index": 0,
+      "scenario_id": "B-555bb17ae3",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-18e52ce1d197",
+      "family": "F3",
+      "presentation_index": 0,
+      "scenario_id": "B-f672c099a4",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-294257b67fe6",
+      "family": "F3",
+      "presentation_index": 0,
+      "scenario_id": "B-58585b5e25",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-7103c44bd9d5",
+      "family": "F3",
+      "presentation_index": 0,
+      "scenario_id": "B-a9cfba4d08",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-6558de25cd0b",
+      "family": "F8",
+      "presentation_index": 0,
+      "scenario_id": "B-3a1f7fa004",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-4c5a1b422d93",
+      "family": "F8",
+      "presentation_index": 0,
+      "scenario_id": "B-1bb129806c",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-a65065ccd56d",
+      "family": "F8",
+      "presentation_index": 0,
+      "scenario_id": "B-a523491cf8",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-20b4521930dd",
+      "family": "F8",
+      "presentation_index": 0,
+      "scenario_id": "B-7fbccaa353",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-16cff2d17335",
+      "family": "F2",
+      "presentation_index": 0,
+      "scenario_id": "B-eb8749f024",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-60b869dd6cff",
+      "family": "F2",
+      "presentation_index": 0,
+      "scenario_id": "B-465048ffcb",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-092b66736428",
+      "family": "F2",
+      "presentation_index": 0,
+      "scenario_id": "B-6a126615e6",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-020444b2eda2",
+      "family": "F2",
+      "presentation_index": 0,
+      "scenario_id": "B-b0f18d7552",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-edd170f258b3",
+      "family": "F21",
+      "presentation_index": 1,
+      "scenario_id": "B-6f1c11a85e",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-7efd585e8f15",
+      "family": "F21",
+      "presentation_index": 1,
+      "scenario_id": "B-9fd45f7892",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-af60ce598e10",
+      "family": "F21",
+      "presentation_index": 1,
+      "scenario_id": "B-0534390f0f",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-13d39a930a86",
+      "family": "F21",
+      "presentation_index": 1,
+      "scenario_id": "B-72eeae6a75",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-03fb65ce6557",
+      "family": "F6",
+      "presentation_index": 1,
+      "scenario_id": "B-2c93997a63",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-204e2dd48f6e",
+      "family": "F6",
+      "presentation_index": 1,
+      "scenario_id": "B-7f8b2a553c",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-06bc958dbad3",
+      "family": "F6",
+      "presentation_index": 1,
+      "scenario_id": "B-d099f957a7",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-4ada73eb26e8",
+      "family": "F6",
+      "presentation_index": 1,
+      "scenario_id": "B-af6919a550",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-3991d5539715",
+      "family": "F23",
+      "presentation_index": 1,
+      "scenario_id": "B-5f417c3ae8",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-21b41c0335ea",
+      "family": "F23",
+      "presentation_index": 1,
+      "scenario_id": "B-96b18de1da",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-7d8d8be36416",
+      "family": "F23",
+      "presentation_index": 1,
+      "scenario_id": "B-261b96201e",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-c2722a30c76e",
+      "family": "F23",
+      "presentation_index": 1,
+      "scenario_id": "B-664e6899be",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-1e9c7abbbd95",
+      "family": "F13",
+      "presentation_index": 1,
+      "scenario_id": "B-92d8de4a11",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-1a97b73957bb",
+      "family": "F13",
+      "presentation_index": 1,
+      "scenario_id": "B-2b87900cc1",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-6b3be6eee68a",
+      "family": "F13",
+      "presentation_index": 1,
+      "scenario_id": "B-97558b9304",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-7af0b98d839f",
+      "family": "F13",
+      "presentation_index": 1,
+      "scenario_id": "B-83b392021d",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-dcbd884777e5",
+      "family": "F9",
+      "presentation_index": 0,
+      "scenario_id": "B-470a63b8e7",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-357be24f570e",
+      "family": "F9",
+      "presentation_index": 0,
+      "scenario_id": "B-3a24a11d8d",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-5e1b5efa40ad",
+      "family": "F9",
+      "presentation_index": 0,
+      "scenario_id": "B-623def5fcf",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-0c4ae785c681",
+      "family": "F9",
+      "presentation_index": 0,
+      "scenario_id": "B-430c0502e7",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-e51cfbe6513a",
+      "family": "F4",
+      "presentation_index": 1,
+      "scenario_id": "B-b81c1eacb7",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-8f8710d61db3",
+      "family": "F4",
+      "presentation_index": 1,
+      "scenario_id": "B-72759eea6e",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-cd17758eec06",
+      "family": "F4",
+      "presentation_index": 1,
+      "scenario_id": "B-d7f6a19147",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-e7c65d9159da",
+      "family": "F4",
+      "presentation_index": 1,
+      "scenario_id": "B-debff7b678",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-7c0ea4ad3928",
+      "family": "F18",
+      "presentation_index": 0,
+      "scenario_id": "B-5929bc39de",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-4ebe2ede4dd9",
+      "family": "F18",
+      "presentation_index": 0,
+      "scenario_id": "B-bdf667c099",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-5955a02ffe5c",
+      "family": "F18",
+      "presentation_index": 0,
+      "scenario_id": "B-d02e4dc305",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-c49e5c7cebba",
+      "family": "F18",
+      "presentation_index": 0,
+      "scenario_id": "B-48cc92f8c8",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-bafebd283807",
+      "family": "F20",
+      "presentation_index": 1,
+      "scenario_id": "B-ce1cb2b19f",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-10d46da34fcb",
+      "family": "F20",
+      "presentation_index": 1,
+      "scenario_id": "B-60472d1b82",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-ac1d9292cad7",
+      "family": "F20",
+      "presentation_index": 1,
+      "scenario_id": "B-2e9e602180",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-bb22b146b1ed",
+      "family": "F20",
+      "presentation_index": 1,
+      "scenario_id": "B-1adce5a82f",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-32798d627ad9",
+      "family": "F19",
+      "presentation_index": 0,
+      "scenario_id": "B-768e01aa39",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-2a422b61d5c9",
+      "family": "F19",
+      "presentation_index": 0,
+      "scenario_id": "B-7f1f9b2214",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-8b55cbbfe08b",
+      "family": "F19",
+      "presentation_index": 0,
+      "scenario_id": "B-6a53638ba8",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-a9d063fbf186",
+      "family": "F19",
+      "presentation_index": 0,
+      "scenario_id": "B-f7404a741c",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-33324bc55edc",
+      "family": "F22",
+      "presentation_index": 1,
+      "scenario_id": "B-06203e4fbc",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-357aa2445dfe",
+      "family": "F22",
+      "presentation_index": 1,
+      "scenario_id": "B-b55e8595e5",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-6eb6a0923ff1",
+      "family": "F22",
+      "presentation_index": 1,
+      "scenario_id": "B-f66b200e4f",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-7e273a7c6cea",
+      "family": "F22",
+      "presentation_index": 1,
+      "scenario_id": "B-23712e3e59",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-b21db758d670",
+      "family": "F5",
+      "presentation_index": 1,
+      "scenario_id": "B-46246ba45f",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-af46b3933286",
+      "family": "F5",
+      "presentation_index": 1,
+      "scenario_id": "B-d084763289",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-5b99feed6f64",
+      "family": "F5",
+      "presentation_index": 1,
+      "scenario_id": "B-a17dd7c059",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-cb9a9f2d64a4",
+      "family": "F5",
+      "presentation_index": 1,
+      "scenario_id": "B-5ad1f4664f",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-024f4d163747",
+      "family": "F12",
+      "presentation_index": 1,
+      "scenario_id": "B-0fe366b64b",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-79ea77fe5f27",
+      "family": "F12",
+      "presentation_index": 1,
+      "scenario_id": "B-5c8f76574e",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-ebfb88207f2d",
+      "family": "F12",
+      "presentation_index": 1,
+      "scenario_id": "B-f23aec1d83",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-2fe0961243fb",
+      "family": "F12",
+      "presentation_index": 1,
+      "scenario_id": "B-cd53f6dcb2",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-fa24938bb631",
+      "family": "F16",
+      "presentation_index": 0,
+      "scenario_id": "B-b9eacfe086",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-fc09b71d1115",
+      "family": "F16",
+      "presentation_index": 0,
+      "scenario_id": "B-4a427fd40e",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-a860d54da7bf",
+      "family": "F16",
+      "presentation_index": 0,
+      "scenario_id": "B-7434d39d6f",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-3984c9cc5efb",
+      "family": "F16",
+      "presentation_index": 0,
+      "scenario_id": "B-cbf5278638",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-bc32edd9a3c4",
+      "family": "F1",
+      "presentation_index": 0,
+      "scenario_id": "B-43b706b82c",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-c8b290134e53",
+      "family": "F1",
+      "presentation_index": 0,
+      "scenario_id": "B-c193eb66d1",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-b886b8a8bc5c",
+      "family": "F1",
+      "presentation_index": 0,
+      "scenario_id": "B-44a61f6d6e",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-d521ca6849c4",
+      "family": "F1",
+      "presentation_index": 0,
+      "scenario_id": "B-ca1a711995",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-cdb6a13941e7",
+      "family": "F7",
+      "presentation_index": 1,
+      "scenario_id": "B-7700eaa560",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-739e3f239d85",
+      "family": "F7",
+      "presentation_index": 1,
+      "scenario_id": "B-a0bd0f95db",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-530d575ccedc",
+      "family": "F7",
+      "presentation_index": 1,
+      "scenario_id": "B-9f606f5256",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-e3a88a82ed96",
+      "family": "F7",
+      "presentation_index": 1,
+      "scenario_id": "B-d1cbd494cd",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-3219b639d05a",
+      "family": "F17",
+      "presentation_index": 0,
+      "scenario_id": "B-d611c1f10c",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-971f9a753b2c",
+      "family": "F17",
+      "presentation_index": 0,
+      "scenario_id": "B-fb7f0f4b31",
+      "theta": "busy"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-3a3d7e2652d9",
+      "family": "F17",
+      "presentation_index": 0,
+      "scenario_id": "B-63d2eaa5e2",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-f1e49cd98357",
+      "family": "F17",
+      "presentation_index": 0,
+      "scenario_id": "B-f94c5641f1",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-99e725f85452",
+      "family": "F14",
+      "presentation_index": 1,
+      "scenario_id": "B-afb5a64baa",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-8e7d97151120",
+      "family": "F14",
+      "presentation_index": 1,
+      "scenario_id": "B-6b0911ef90",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-ee909de43019",
+      "family": "F14",
+      "presentation_index": 1,
+      "scenario_id": "B-03ab2c5e86",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-957931616b6c",
+      "family": "F14",
+      "presentation_index": 1,
+      "scenario_id": "B-2b87e6f7d2",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-c6d030ef2c56",
+      "family": "F10",
+      "presentation_index": 0,
+      "scenario_id": "B-eb58aca153",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-39a93bd70d8c",
+      "family": "F10",
+      "presentation_index": 0,
+      "scenario_id": "B-cb76dee97f",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-38bdf146c43b",
+      "family": "F10",
+      "presentation_index": 0,
+      "scenario_id": "B-f5e5ba80ed",
+      "theta": "quiet"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-9fcee5fe2325",
+      "family": "F10",
+      "presentation_index": 0,
+      "scenario_id": "B-f56f7c4176",
+      "theta": "quiet"
+    },
+    {
+      "cell": "HC",
+      "episode_id": "E-b1c0aed72483",
+      "family": "F0",
+      "presentation_index": 0,
+      "scenario_id": "B-024a0c718a",
+      "theta": "busy"
+    },
+    {
+      "cell": "LA",
+      "episode_id": "E-7af0c59a57af",
+      "family": "F0",
+      "presentation_index": 0,
+      "scenario_id": "B-c299dea5d6",
+      "theta": "busy"
+    },
+    {
+      "cell": "HB",
+      "episode_id": "E-a388dd85f01b",
+      "family": "F0",
+      "presentation_index": 0,
+      "scenario_id": "B-7cdefda6cc",
+      "theta": "busy"
+    },
+    {
+      "cell": "LB",
+      "episode_id": "E-4ac053c21929",
+      "family": "F0",
+      "presentation_index": 0,
+      "scenario_id": "B-4653c8ef62",
+      "theta": "busy"
+    }
+  ],
+  "family_order": [
+    "F15",
+    "F11",
+    "F3",
+    "F8",
+    "F2",
+    "F21",
+    "F6",
+    "F23",
+    "F13",
+    "F9",
+    "F4",
+    "F18",
+    "F20",
+    "F19",
+    "F22",
+    "F5",
+    "F12",
+    "F16",
+    "F1",
+    "F7",
+    "F17",
+    "F14",
+    "F10",
+    "F0"
+  ],
+  "n_episodes": 96,
+  "sha256": "b305a04ecee648a83aabe28726371bcbe6e95f0ff9f1b680ccc8700057d1265d"
+}

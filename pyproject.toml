@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "note-010"
+version = "1.0.0"
+description = "Experiment Note 10: economic sensitivity of agent clarification (study package n11)"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "David M. Woollard" }]
+# The shared ask-or-act harness from Experiment Note 07, pinned to the commit of release v1.0.0.
+dependencies = ["askact @ git+https://github.com/woollard/note-007.git@fe411700cfc234aac839934a03fad53b5e9cd97a"]
+
+[project.optional-dependencies]
+# Only for regenerating the frozen scenarios: the original builder (n11.build) imports one rendering helper,
+# facing_text, from the Note 08 study package n09. Pinned to the commit of note-008 release v1.0.0.
+rebuild = ["note-008 @ git+https://github.com/woollard/note-008.git@18b0db4d44d6208540a8d9c7c656efda460c29d8"]
+
+[project.urls]
+Repository = "https://github.com/woollard/note-010"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["n11"]

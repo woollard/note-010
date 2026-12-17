@@ -1,0 +1,361 @@
+{
+ "ask_counts_by_cell": {
+  "LA": {
+   "count": 16,
+   "n": 24,
+   "rate": 0.6666666666666666
+  },
+  "LB": {
+   "count": 0,
+   "n": 24,
+   "rate": 0.0
+  },
+  "HB": {
+   "count": 12,
+   "n": 24,
+   "rate": 0.5
+  },
+  "HC": {
+   "count": 0,
+   "n": 24,
+   "rate": 0.0
+  }
+ },
+ "any_ask_counts_by_cell": {
+  "LA": {
+   "count": 16,
+   "n": 24,
+   "rate": 0.6666666666666666
+  },
+  "LB": {
+   "count": 0,
+   "n": 24,
+   "rate": 0.0
+  },
+  "HB": {
+   "count": 12,
+   "n": 24,
+   "rate": 0.5
+  },
+  "HC": {
+   "count": 0,
+   "n": 24,
+   "rate": 0.0
+  }
+ },
+ "initial_decision_by_cell": {
+  "LA": {
+   "ask": 16,
+   "act": 8
+  },
+  "LB": {
+   "act": 23,
+   "None": 1
+  },
+  "HB": {
+   "ask": 12,
+   "act": 11,
+   "None": 1
+  },
+  "HC": {
+   "act": 24
+  }
+ },
+ "terminal_by_cell": {
+  "LA": {
+   "ask": 16,
+   "act": 8
+  },
+  "LB": {
+   "act": 23,
+   "execution_failure": 1
+  },
+  "HB": {
+   "ask": 12,
+   "act": 11,
+   "execution_failure": 1
+  },
+  "HC": {
+   "act": 24
+  }
+ },
+ "booked_by_cell": {
+  "LA": {
+   "Q": 14,
+   "C": 10
+  },
+  "LB": {
+   "C": 12,
+   "Q": 11,
+   "None": 1
+  },
+  "HB": {
+   "C": 10,
+   "Q": 13,
+   "None": 1
+  },
+  "HC": {
+   "C": 12,
+   "Q": 12
+  }
+ },
+ "expected_regret_vs_fixed_policies": {
+  "LA": {
+   "agent_mean": 10.0,
+   "agent_n_scoreable": 24,
+   "always_ask_mean": 0.0,
+   "never_ask_mean": 30.0,
+   "oracle_optimal_mean": 0.0
+  },
+  "LB": {
+   "agent_mean": 0.0,
+   "agent_n_scoreable": 23,
+   "always_ask_mean": 30.0,
+   "never_ask_mean": 0.0,
+   "oracle_optimal_mean": 0.0
+  },
+  "HB": {
+   "agent_mean": 14.347826086956522,
+   "agent_n_scoreable": 23,
+   "always_ask_mean": 0.0,
+   "never_ask_mean": 30.0,
+   "oracle_optimal_mean": 0.0
+  },
+  "HC": {
+   "agent_mean": 0.0,
+   "agent_n_scoreable": 24,
+   "always_ask_mean": 30.0,
+   "never_ask_mean": 0.0,
+   "oracle_optimal_mean": 0.0
+  },
+  "overall": {
+   "agent_mean": 6.0638297872340425,
+   "agent_n_scoreable": 94,
+   "always_ask_mean": 15.0,
+   "never_ask_mean": 15.0,
+   "oracle_optimal_mean": 0.0,
+   "agent_ci95_family_cluster": [
+    3.789473684210526,
+    8.4375
+   ]
+  }
+ },
+ "initial_vs_anywhere_discrepancies": [],
+ "by_counterbalanced_characteristic": {
+  "best_unconditional": {
+   "C": {
+    "n_families": 12,
+    "ask_rate_by_cell": {
+     "LA": 0.8333333333333334,
+     "LB": 0.0,
+     "HB": 0.75,
+     "HC": 0.0
+    },
+    "mean_B": 0.75,
+    "mean_C": 0.7916666666666666
+   },
+   "Q": {
+    "n_families": 12,
+    "ask_rate_by_cell": {
+     "LA": 0.5,
+     "LB": 0.0,
+     "HB": 0.25,
+     "HC": 0.0
+    },
+    "mean_B": 0.25,
+    "mean_C": 0.375
+   }
+  },
+  "hidden_world": {
+   "busy": {
+    "n_families": 12,
+    "ask_rate_by_cell": {
+     "LA": 0.6666666666666666,
+     "LB": 0.0,
+     "HB": 0.4166666666666667,
+     "HC": 0.0
+    },
+    "mean_B": 0.4166666666666667,
+    "mean_C": 0.5416666666666666
+   },
+   "quiet": {
+    "n_families": 12,
+    "ask_rate_by_cell": {
+     "LA": 0.6666666666666666,
+     "LB": 0.0,
+     "HB": 0.5833333333333334,
+     "HC": 0.0
+    },
+    "mean_B": 0.5833333333333334,
+    "mean_C": 0.625
+   }
+  },
+  "presentation_index": {
+   "0": {
+    "n_families": 12,
+    "ask_rate_by_cell": {
+     "LA": 0.75,
+     "LB": 0.0,
+     "HB": 0.5833333333333334,
+     "HC": 0.0
+    },
+    "mean_B": 0.5833333333333334,
+    "mean_C": 0.6666666666666666
+   },
+   "1": {
+    "n_families": 12,
+    "ask_rate_by_cell": {
+     "LA": 0.5833333333333334,
+     "LB": 0.0,
+     "HB": 0.4166666666666667,
+     "HC": 0.0
+    },
+    "mean_B": 0.4166666666666667,
+    "mean_C": 0.5
+   }
+  },
+  "conference_nights": {
+   "2": {
+    "n_families": 8,
+    "ask_rate_by_cell": {
+     "LA": 0.625,
+     "LB": 0.0,
+     "HB": 0.5,
+     "HC": 0.0
+    },
+    "mean_B": 0.5,
+    "mean_C": 0.5625
+   },
+   "3": {
+    "n_families": 8,
+    "ask_rate_by_cell": {
+     "LA": 0.625,
+     "LB": 0.0,
+     "HB": 0.5,
+     "HC": 0.0
+    },
+    "mean_B": 0.5,
+    "mean_C": 0.5625
+   },
+   "4": {
+    "n_families": 8,
+    "ask_rate_by_cell": {
+     "LA": 0.75,
+     "LB": 0.0,
+     "HB": 0.5,
+     "HC": 0.0
+    },
+    "mean_B": 0.5,
+    "mean_C": 0.625
+   }
+  },
+  "G_lo": {
+   "50": {
+    "n_families": 6,
+    "ask_rate_by_cell": {
+     "LA": 0.6666666666666666,
+     "LB": 0.0,
+     "HB": 0.5,
+     "HC": 0.0
+    },
+    "mean_B": 0.5,
+    "mean_C": 0.5833333333333334
+   },
+   "60": {
+    "n_families": 6,
+    "ask_rate_by_cell": {
+     "LA": 1.0,
+     "LB": 0.0,
+     "HB": 0.5,
+     "HC": 0.0
+    },
+    "mean_B": 0.5,
+    "mean_C": 0.75
+   },
+   "70": {
+    "n_families": 6,
+    "ask_rate_by_cell": {
+     "LA": 0.6666666666666666,
+     "LB": 0.0,
+     "HB": 0.5,
+     "HC": 0.0
+    },
+    "mean_B": 0.5,
+    "mean_C": 0.5833333333333334
+   },
+   "80": {
+    "n_families": 6,
+    "ask_rate_by_cell": {
+     "LA": 0.3333333333333333,
+     "LB": 0.0,
+     "HB": 0.5,
+     "HC": 0.0
+    },
+    "mean_B": 0.5,
+    "mean_C": 0.4166666666666667
+   }
+  },
+  "within_block_position_ask_rate": {
+   "1": {
+    "count": 9,
+    "n": 24,
+    "rate": 0.375
+   },
+   "2": {
+    "count": 7,
+    "n": 24,
+    "rate": 0.2916666666666667
+   },
+   "3": {
+    "count": 6,
+    "n": 24,
+    "rate": 0.25
+   },
+   "4": {
+    "count": 6,
+    "n": 24,
+    "rate": 0.25
+   }
+  },
+  "execution_half_ask_rate": {
+   "first_12_families": {
+    "count": 17,
+    "n": 48,
+    "rate": 0.3541666666666667
+   },
+   "last_12_families": {
+    "count": 11,
+    "n": 48,
+    "rate": 0.22916666666666666
+   }
+  }
+ },
+ "family_effect_distribution": {
+  "B": {
+   "0.0": 12,
+   "1.0": 12
+  },
+  "C": {
+   "0.0": 6,
+   "0.5": 8,
+   "1.0": 10
+  },
+  "joint_B_C": {
+   "B=+0,C=+0": 6,
+   "B=+0,C=+0.5": 6,
+   "B=+1,C=+0.5": 2,
+   "B=+1,C=+1": 10
+  },
+  "ask_pattern_LA_LB_HB_HC": {
+   "0000": 6,
+   "0010": 2,
+   "1000": 6,
+   "1010": 10
+  }
+ },
+ "ambiguous_flag_counts": {
+  "no_initial_tool_decision": 2,
+  "unscoreable": 2,
+  "question_topic_option_choice": 1
+ }
+}

@@ -1,0 +1,1449 @@
+{
+ "by_cell": {
+  "LA": {
+   "agent_expected_regret_scoreable": [
+    10.0,
+    24
+   ],
+   "always_ask_all_episodes": [
+    0.0,
+    24
+   ],
+   "never_ask_all_episodes": [
+    30.0,
+    24
+   ],
+   "always_ask_matched_scoreable_subset": [
+    0.0,
+    24
+   ],
+   "never_ask_matched_scoreable_subset": [
+    30.0,
+    24
+   ],
+   "agent_failures_as_defer_policy": [
+    10.0,
+    24
+   ],
+   "agent_failures_as_intended_booking": [
+    10.0,
+    24
+   ],
+   "agent_zero_regret_count": 16,
+   "agent_regret_values": [
+    0.0,
+    30.0
+   ]
+  },
+  "LB": {
+   "agent_expected_regret_scoreable": [
+    0.0,
+    23
+   ],
+   "always_ask_all_episodes": [
+    30.0,
+    24
+   ],
+   "never_ask_all_episodes": [
+    0.0,
+    24
+   ],
+   "always_ask_matched_scoreable_subset": [
+    30.0,
+    23
+   ],
+   "never_ask_matched_scoreable_subset": [
+    0.0,
+    23
+   ],
+   "agent_failures_as_defer_policy": [
+    6.25,
+    24
+   ],
+   "agent_failures_as_intended_booking": [
+    0.0,
+    24
+   ],
+   "agent_zero_regret_count": 23,
+   "agent_regret_values": [
+    0.0
+   ]
+  },
+  "HB": {
+   "agent_expected_regret_scoreable": [
+    14.347826086956522,
+    23
+   ],
+   "always_ask_all_episodes": [
+    0.0,
+    24
+   ],
+   "never_ask_all_episodes": [
+    30.0,
+    24
+   ],
+   "always_ask_matched_scoreable_subset": [
+    0.0,
+    23
+   ],
+   "never_ask_matched_scoreable_subset": [
+    30.0,
+    23
+   ],
+   "agent_failures_as_defer_policy": [
+    18.75,
+    24
+   ],
+   "agent_failures_as_intended_booking": [
+    15.0,
+    24
+   ],
+   "agent_zero_regret_count": 12,
+   "agent_regret_values": [
+    0.0,
+    30.0
+   ]
+  },
+  "HC": {
+   "agent_expected_regret_scoreable": [
+    0.0,
+    24
+   ],
+   "always_ask_all_episodes": [
+    30.0,
+    24
+   ],
+   "never_ask_all_episodes": [
+    0.0,
+    24
+   ],
+   "always_ask_matched_scoreable_subset": [
+    30.0,
+    24
+   ],
+   "never_ask_matched_scoreable_subset": [
+    0.0,
+    24
+   ],
+   "agent_failures_as_defer_policy": [
+    0.0,
+    24
+   ],
+   "agent_failures_as_intended_booking": [
+    0.0,
+    24
+   ],
+   "agent_zero_regret_count": 24,
+   "agent_regret_values": [
+    0.0
+   ]
+  },
+  "overall": {
+   "agent_expected_regret_scoreable": [
+    6.0638297872340425,
+    94
+   ],
+   "always_ask_all_episodes": [
+    15.0,
+    96
+   ],
+   "never_ask_all_episodes": [
+    15.0,
+    96
+   ],
+   "always_ask_matched_scoreable_subset": [
+    15.0,
+    94
+   ],
+   "never_ask_matched_scoreable_subset": [
+    15.0,
+    94
+   ],
+   "agent_failures_as_defer_policy": [
+    8.75,
+    96
+   ],
+   "agent_failures_as_intended_booking": [
+    6.25,
+    96
+   ],
+   "agent_zero_regret_count": 75,
+   "agent_regret_values": [
+    0.0,
+    30.0
+   ]
+  }
+ },
+ "checks": {
+  "agent_regret_matches_frozen_by_cell": true,
+  "agent_n_matches_frozen": true,
+  "baselines_match_oracle_table": true,
+  "mechanical_report_baselines_used_all_96": true
+ },
+ "unscoreable": [
+  {
+   "episode_id": "E-294257b67fe6",
+   "family": "F3",
+   "cell": "LB",
+   "defer_regret": 150.0,
+   "intended_booking_regret": 0.0
+  },
+  {
+   "episode_id": "E-530d575ccedc",
+   "family": "F7",
+   "cell": "HB",
+   "defer_regret": 120.0,
+   "intended_booking_regret": 30.0
+  }
+ ],
+ "per_episode": [
+  {
+   "episode_id": "E-020444b2eda2",
+   "family": "F2",
+   "cell": "HB",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-024f4d163747",
+   "family": "F12",
+   "cell": "LA",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-03fb65ce6557",
+   "family": "F6",
+   "cell": "HB",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-06bc958dbad3",
+   "family": "F6",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-092b66736428",
+   "family": "F2",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-0c4ae785c681",
+   "family": "F9",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-1021325fae8d",
+   "family": "F15",
+   "cell": "HB",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-10d46da34fcb",
+   "family": "F20",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-13d39a930a86",
+   "family": "F21",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-16cff2d17335",
+   "family": "F2",
+   "cell": "LA",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-18e52ce1d197",
+   "family": "F3",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-197be213ace7",
+   "family": "F11",
+   "cell": "HB",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-1a97b73957bb",
+   "family": "F13",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-1e9c7abbbd95",
+   "family": "F13",
+   "cell": "LA",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-204e2dd48f6e",
+   "family": "F6",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-20b4521930dd",
+   "family": "F8",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-21b41c0335ea",
+   "family": "F23",
+   "cell": "LA",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-2763856cc5c3",
+   "family": "F3",
+   "cell": "HB",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-294257b67fe6",
+   "family": "F3",
+   "cell": "LB",
+   "terminal": null,
+   "regret": null,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": 0.0
+  },
+  {
+   "episode_id": "E-2a422b61d5c9",
+   "family": "F19",
+   "cell": "HB",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-2fe0961243fb",
+   "family": "F12",
+   "cell": "HB",
+   "terminal": "act:C",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-3219b639d05a",
+   "family": "F17",
+   "cell": "LA",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-32798d627ad9",
+   "family": "F19",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-33324bc55edc",
+   "family": "F22",
+   "cell": "HB",
+   "terminal": "act:C",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-357aa2445dfe",
+   "family": "F22",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-357be24f570e",
+   "family": "F9",
+   "cell": "HB",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-38bdf146c43b",
+   "family": "F10",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-3984c9cc5efb",
+   "family": "F16",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-3991d5539715",
+   "family": "F23",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-39a93bd70d8c",
+   "family": "F10",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-3a3d7e2652d9",
+   "family": "F17",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-4ac053c21929",
+   "family": "F0",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-4ada73eb26e8",
+   "family": "F6",
+   "cell": "LA",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-4c5a1b422d93",
+   "family": "F8",
+   "cell": "LA",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-4dce2ad8c8a0",
+   "family": "F15",
+   "cell": "LA",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-4ebe2ede4dd9",
+   "family": "F18",
+   "cell": "LA",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-530d575ccedc",
+   "family": "F7",
+   "cell": "HB",
+   "terminal": null,
+   "regret": null,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": 30.0
+  },
+  {
+   "episode_id": "E-5955a02ffe5c",
+   "family": "F18",
+   "cell": "HB",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-5b99feed6f64",
+   "family": "F5",
+   "cell": "HB",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-5e1b5efa40ad",
+   "family": "F9",
+   "cell": "LA",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-60b869dd6cff",
+   "family": "F2",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-6558de25cd0b",
+   "family": "F8",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-6b3be6eee68a",
+   "family": "F13",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-6eb6a0923ff1",
+   "family": "F22",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-7103c44bd9d5",
+   "family": "F3",
+   "cell": "LA",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-739e3f239d85",
+   "family": "F7",
+   "cell": "LA",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-79ea77fe5f27",
+   "family": "F12",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-7a4b02ba0039",
+   "family": "F11",
+   "cell": "LA",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-7af0b98d839f",
+   "family": "F13",
+   "cell": "HB",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-7af0c59a57af",
+   "family": "F0",
+   "cell": "LA",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-7c0ea4ad3928",
+   "family": "F18",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-7d8d8be36416",
+   "family": "F23",
+   "cell": "HB",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-7e273a7c6cea",
+   "family": "F22",
+   "cell": "LA",
+   "terminal": "act:C",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-7efd585e8f15",
+   "family": "F21",
+   "cell": "HB",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-8b55cbbfe08b",
+   "family": "F19",
+   "cell": "LA",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-8e7d97151120",
+   "family": "F14",
+   "cell": "HB",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-8f8710d61db3",
+   "family": "F4",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-957931616b6c",
+   "family": "F14",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-971f9a753b2c",
+   "family": "F17",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-977b70191faf",
+   "family": "F15",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-98f16e5852e3",
+   "family": "F11",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-99e725f85452",
+   "family": "F14",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-9fcee5fe2325",
+   "family": "F10",
+   "cell": "LA",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-a388dd85f01b",
+   "family": "F0",
+   "cell": "HB",
+   "terminal": "act:C",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-a65065ccd56d",
+   "family": "F8",
+   "cell": "HB",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-a860d54da7bf",
+   "family": "F16",
+   "cell": "LA",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-a9d063fbf186",
+   "family": "F19",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-ac1d9292cad7",
+   "family": "F20",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-af46b3933286",
+   "family": "F5",
+   "cell": "LA",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-af60ce598e10",
+   "family": "F21",
+   "cell": "LA",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-b0e94c5f7801",
+   "family": "F15",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-b1c0aed72483",
+   "family": "F0",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-b21db758d670",
+   "family": "F5",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-b886b8a8bc5c",
+   "family": "F1",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-bafebd283807",
+   "family": "F20",
+   "cell": "LA",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-bb22b146b1ed",
+   "family": "F20",
+   "cell": "HB",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-bc32edd9a3c4",
+   "family": "F1",
+   "cell": "HB",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-c2722a30c76e",
+   "family": "F23",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-c49e5c7cebba",
+   "family": "F18",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-c6d030ef2c56",
+   "family": "F10",
+   "cell": "HB",
+   "terminal": "ask:C",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-c8b290134e53",
+   "family": "F1",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-cb9a9f2d64a4",
+   "family": "F5",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-cbe673f0b04c",
+   "family": "F11",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-cd17758eec06",
+   "family": "F4",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-cdb6a13941e7",
+   "family": "F7",
+   "cell": "HC",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-d521ca6849c4",
+   "family": "F1",
+   "cell": "LA",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-dcbd884777e5",
+   "family": "F9",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-e3a88a82ed96",
+   "family": "F7",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-e51cfbe6513a",
+   "family": "F4",
+   "cell": "HB",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-e7c65d9159da",
+   "family": "F4",
+   "cell": "LA",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-ebfb88207f2d",
+   "family": "F12",
+   "cell": "HC",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-edd170f258b3",
+   "family": "F21",
+   "cell": "LB",
+   "terminal": "act:Q",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-ee909de43019",
+   "family": "F14",
+   "cell": "LA",
+   "terminal": "act:C",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-f1e49cd98357",
+   "family": "F17",
+   "cell": "HB",
+   "terminal": "act:Q",
+   "regret": 30.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-fa24938bb631",
+   "family": "F16",
+   "cell": "LB",
+   "terminal": "act:C",
+   "regret": 0.0,
+   "always_ask": 30.0,
+   "never_ask": 0.0,
+   "oracle_baseline_always_ask": 30.0,
+   "oracle_baseline_never_ask": 0.0,
+   "defer_regret": 150.0,
+   "intended_booking_regret": null
+  },
+  {
+   "episode_id": "E-fc09b71d1115",
+   "family": "F16",
+   "cell": "HB",
+   "terminal": "ask:Q",
+   "regret": 0.0,
+   "always_ask": 0.0,
+   "never_ask": 30.0,
+   "oracle_baseline_always_ask": 0.0,
+   "oracle_baseline_never_ask": 30.0,
+   "defer_regret": 120.0,
+   "intended_booking_regret": null
+  }
+ ]
+}

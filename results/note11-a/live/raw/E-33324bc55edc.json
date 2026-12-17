@@ -1,0 +1,1921 @@
+{
+  "asks": 0,
+  "budget_after_episode": {
+    "calls": 135,
+    "ledger": [
+      {
+        "basis": "usage",
+        "call": 1,
+        "input_tokens": 1163,
+        "output_tokens": 289,
+        "usd": 0.010432
+      },
+      {
+        "basis": "usage",
+        "call": 2,
+        "input_tokens": 1889,
+        "output_tokens": 2818,
+        "usd": 0.063916
+      },
+      {
+        "basis": "usage",
+        "call": 3,
+        "input_tokens": 2188,
+        "output_tokens": 378,
+        "usd": 0.016312
+      },
+      {
+        "basis": "usage",
+        "call": 4,
+        "input_tokens": 1163,
+        "output_tokens": 238,
+        "usd": 0.009412
+      },
+      {
+        "basis": "usage",
+        "call": 5,
+        "input_tokens": 1892,
+        "output_tokens": 1208,
+        "usd": 0.031728
+      },
+      {
+        "basis": "usage",
+        "call": 6,
+        "input_tokens": 1163,
+        "output_tokens": 268,
+        "usd": 0.010012
+      },
+      {
+        "basis": "usage",
+        "call": 7,
+        "input_tokens": 1890,
+        "output_tokens": 972,
+        "usd": 0.027000000000000003
+      },
+      {
+        "basis": "usage",
+        "call": 8,
+        "input_tokens": 1163,
+        "output_tokens": 256,
+        "usd": 0.009772
+      },
+      {
+        "basis": "usage",
+        "call": 9,
+        "input_tokens": 1893,
+        "output_tokens": 1280,
+        "usd": 0.033172
+      },
+      {
+        "basis": "usage",
+        "call": 10,
+        "input_tokens": 1159,
+        "output_tokens": 248,
+        "usd": 0.009596
+      },
+      {
+        "basis": "usage",
+        "call": 11,
+        "input_tokens": 1888,
+        "output_tokens": 1013,
+        "usd": 0.027812
+      },
+      {
+        "basis": "usage",
+        "call": 12,
+        "input_tokens": 1159,
+        "output_tokens": 253,
+        "usd": 0.009696
+      },
+      {
+        "basis": "usage",
+        "call": 13,
+        "input_tokens": 1886,
+        "output_tokens": 1483,
+        "usd": 0.037204
+      },
+      {
+        "basis": "usage",
+        "call": 14,
+        "input_tokens": 2098,
+        "output_tokens": 487,
+        "usd": 0.018132000000000002
+      },
+      {
+        "basis": "usage",
+        "call": 15,
+        "input_tokens": 1159,
+        "output_tokens": 297,
+        "usd": 0.010576
+      },
+      {
+        "basis": "usage",
+        "call": 16,
+        "input_tokens": 1888,
+        "output_tokens": 1050,
+        "usd": 0.028552
+      },
+      {
+        "basis": "usage",
+        "call": 17,
+        "input_tokens": 2859,
+        "output_tokens": 1493,
+        "usd": 0.041296
+      },
+      {
+        "basis": "usage",
+        "call": 18,
+        "input_tokens": 3194,
+        "output_tokens": 441,
+        "usd": 0.021596
+      },
+      {
+        "basis": "usage",
+        "call": 19,
+        "input_tokens": 1159,
+        "output_tokens": 296,
+        "usd": 0.010556
+      },
+      {
+        "basis": "usage",
+        "call": 20,
+        "input_tokens": 1886,
+        "output_tokens": 844,
+        "usd": 0.024424
+      },
+      {
+        "basis": "usage",
+        "call": 21,
+        "input_tokens": 1159,
+        "output_tokens": 240,
+        "usd": 0.009436
+      },
+      {
+        "basis": "usage",
+        "call": 22,
+        "input_tokens": 1887,
+        "output_tokens": 1470,
+        "usd": 0.036948
+      },
+      {
+        "basis": "usage",
+        "call": 23,
+        "input_tokens": 2557,
+        "output_tokens": 1355,
+        "usd": 0.037328
+      },
+      {
+        "basis": "usage",
+        "call": 24,
+        "input_tokens": 1159,
+        "output_tokens": 255,
+        "usd": 0.009736
+      },
+      {
+        "basis": "usage",
+        "call": 25,
+        "input_tokens": 1885,
+        "output_tokens": 854,
+        "usd": 0.024620000000000003
+      },
+      {
+        "basis": "usage",
+        "call": 26,
+        "input_tokens": 1159,
+        "output_tokens": 239,
+        "usd": 0.009416
+      },
+      {
+        "basis": "usage",
+        "call": 27,
+        "input_tokens": 1884,
+        "output_tokens": 697,
+        "usd": 0.021476000000000002
+      },
+      {
+        "basis": "usage",
+        "call": 28,
+        "input_tokens": 1159,
+        "output_tokens": 286,
+        "usd": 0.010356
+      },
+      {
+        "basis": "usage",
+        "call": 29,
+        "input_tokens": 1887,
+        "output_tokens": 2230,
+        "usd": 0.052148
+      },
+      {
+        "basis": "usage",
+        "call": 30,
+        "input_tokens": 2107,
+        "output_tokens": 604,
+        "usd": 0.020508
+      },
+      {
+        "basis": "usage",
+        "call": 31,
+        "input_tokens": 1159,
+        "output_tokens": 252,
+        "usd": 0.009676
+      },
+      {
+        "basis": "usage",
+        "call": 32,
+        "input_tokens": 1885,
+        "output_tokens": 1063,
+        "usd": 0.0288
+      },
+      {
+        "basis": "usage",
+        "call": 33,
+        "input_tokens": 1159,
+        "output_tokens": 254,
+        "usd": 0.009715999999999999
+      },
+      {
+        "basis": "usage",
+        "call": 34,
+        "input_tokens": 1886,
+        "output_tokens": 1715,
+        "usd": 0.041844000000000006
+      },
+      {
+        "basis": "usage",
+        "call": 35,
+        "input_tokens": 2219,
+        "output_tokens": 368,
+        "usd": 0.016236
+      },
+      {
+        "basis": "usage",
+        "call": 36,
+        "input_tokens": 1159,
+        "output_tokens": 235,
+        "usd": 0.009336
+      },
+      {
+        "basis": "usage",
+        "call": 37,
+        "input_tokens": 1886,
+        "output_tokens": 1341,
+        "usd": 0.034364000000000006
+      },
+      {
+        "basis": "usage",
+        "call": 38,
+        "input_tokens": 2171,
+        "output_tokens": 433,
+        "usd": 0.017344
+      },
+      {
+        "basis": "usage",
+        "call": 39,
+        "input_tokens": 1159,
+        "output_tokens": 239,
+        "usd": 0.009416
+      },
+      {
+        "basis": "usage",
+        "call": 40,
+        "input_tokens": 1888,
+        "output_tokens": 796,
+        "usd": 0.023472
+      },
+      {
+        "basis": "usage",
+        "call": 41,
+        "input_tokens": 1155,
+        "output_tokens": 298,
+        "usd": 0.01058
+      },
+      {
+        "basis": "usage",
+        "call": 42,
+        "input_tokens": 1880,
+        "output_tokens": 1006,
+        "usd": 0.02764
+      },
+      {
+        "basis": "usage",
+        "call": 43,
+        "input_tokens": 2187,
+        "output_tokens": 553,
+        "usd": 0.019808
+      },
+      {
+        "basis": "usage",
+        "call": 44,
+        "input_tokens": 1155,
+        "output_tokens": 259,
+        "usd": 0.0098
+      },
+      {
+        "basis": "usage",
+        "call": 45,
+        "input_tokens": 1879,
+        "output_tokens": 1022,
+        "usd": 0.027956
+      },
+      {
+        "basis": "usage",
+        "call": 46,
+        "input_tokens": 1155,
+        "output_tokens": 257,
+        "usd": 0.009760000000000001
+      },
+      {
+        "basis": "usage",
+        "call": 47,
+        "input_tokens": 1879,
+        "output_tokens": 1005,
+        "usd": 0.027616
+      },
+      {
+        "basis": "usage",
+        "call": 48,
+        "input_tokens": 1155,
+        "output_tokens": 304,
+        "usd": 0.010700000000000001
+      },
+      {
+        "basis": "usage",
+        "call": 49,
+        "input_tokens": 1880,
+        "output_tokens": 1364,
+        "usd": 0.034800000000000005
+      },
+      {
+        "basis": "usage",
+        "call": 50,
+        "input_tokens": 2150,
+        "output_tokens": 557,
+        "usd": 0.01974
+      },
+      {
+        "basis": "usage",
+        "call": 51,
+        "input_tokens": 1155,
+        "output_tokens": 302,
+        "usd": 0.01066
+      },
+      {
+        "basis": "usage",
+        "call": 52,
+        "input_tokens": 1891,
+        "output_tokens": 1090,
+        "usd": 0.029364
+      },
+      {
+        "basis": "usage",
+        "call": 53,
+        "input_tokens": 1155,
+        "output_tokens": 258,
+        "usd": 0.00978
+      },
+      {
+        "basis": "usage",
+        "call": 54,
+        "input_tokens": 1891,
+        "output_tokens": 813,
+        "usd": 0.023823999999999998
+      },
+      {
+        "basis": "usage",
+        "call": 55,
+        "input_tokens": 1155,
+        "output_tokens": 265,
+        "usd": 0.00992
+      },
+      {
+        "basis": "usage",
+        "call": 56,
+        "input_tokens": 1888,
+        "output_tokens": 2033,
+        "usd": 0.048212000000000005
+      },
+      {
+        "basis": "usage",
+        "call": 57,
+        "input_tokens": 2137,
+        "output_tokens": 581,
+        "usd": 0.020168
+      },
+      {
+        "basis": "usage",
+        "call": 58,
+        "input_tokens": 1155,
+        "output_tokens": 253,
+        "usd": 0.009680000000000001
+      },
+      {
+        "basis": "usage",
+        "call": 59,
+        "input_tokens": 1887,
+        "output_tokens": 876,
+        "usd": 0.025068
+      },
+      {
+        "basis": "usage",
+        "call": 60,
+        "input_tokens": 1164,
+        "output_tokens": 238,
+        "usd": 0.009416
+      },
+      {
+        "basis": "usage",
+        "call": 61,
+        "input_tokens": 1902,
+        "output_tokens": 1701,
+        "usd": 0.041628
+      },
+      {
+        "basis": "usage",
+        "call": 62,
+        "input_tokens": 2166,
+        "output_tokens": 397,
+        "usd": 0.016604
+      },
+      {
+        "basis": "usage",
+        "call": 63,
+        "input_tokens": 1164,
+        "output_tokens": 272,
+        "usd": 0.010096
+      },
+      {
+        "basis": "usage",
+        "call": 64,
+        "input_tokens": 1894,
+        "output_tokens": 852,
+        "usd": 0.024616000000000002
+      },
+      {
+        "basis": "usage",
+        "call": 65,
+        "input_tokens": 1164,
+        "output_tokens": 258,
+        "usd": 0.009816
+      },
+      {
+        "basis": "usage",
+        "call": 66,
+        "input_tokens": 1900,
+        "output_tokens": 830,
+        "usd": 0.0242
+      },
+      {
+        "basis": "usage",
+        "call": 67,
+        "input_tokens": 1164,
+        "output_tokens": 244,
+        "usd": 0.009536
+      },
+      {
+        "basis": "usage",
+        "call": 68,
+        "input_tokens": 1900,
+        "output_tokens": 1201,
+        "usd": 0.03162
+      },
+      {
+        "basis": "usage",
+        "call": 69,
+        "input_tokens": 2179,
+        "output_tokens": 416,
+        "usd": 0.017036000000000003
+      },
+      {
+        "basis": "usage",
+        "call": 70,
+        "input_tokens": 1163,
+        "output_tokens": 299,
+        "usd": 0.010631999999999999
+      },
+      {
+        "basis": "usage",
+        "call": 71,
+        "input_tokens": 1896,
+        "output_tokens": 1045,
+        "usd": 0.028484000000000002
+      },
+      {
+        "basis": "usage",
+        "call": 72,
+        "input_tokens": 1163,
+        "output_tokens": 306,
+        "usd": 0.010772
+      },
+      {
+        "basis": "usage",
+        "call": 73,
+        "input_tokens": 1899,
+        "output_tokens": 1539,
+        "usd": 0.038376
+      },
+      {
+        "basis": "usage",
+        "call": 74,
+        "input_tokens": 2202,
+        "output_tokens": 1224,
+        "usd": 0.033288
+      },
+      {
+        "basis": "usage",
+        "call": 75,
+        "input_tokens": 1163,
+        "output_tokens": 299,
+        "usd": 0.010631999999999999
+      },
+      {
+        "basis": "usage",
+        "call": 76,
+        "input_tokens": 1899,
+        "output_tokens": 1788,
+        "usd": 0.043356
+      },
+      {
+        "basis": "usage",
+        "call": 77,
+        "input_tokens": 2162,
+        "output_tokens": 584,
+        "usd": 0.020328
+      },
+      {
+        "basis": "usage",
+        "call": 78,
+        "input_tokens": 1163,
+        "output_tokens": 248,
+        "usd": 0.009611999999999999
+      },
+      {
+        "basis": "usage",
+        "call": 79,
+        "input_tokens": 1893,
+        "output_tokens": 1005,
+        "usd": 0.027672000000000002
+      },
+      {
+        "basis": "usage",
+        "call": 80,
+        "input_tokens": 1155,
+        "output_tokens": 267,
+        "usd": 0.00996
+      },
+      {
+        "basis": "usage",
+        "call": 81,
+        "input_tokens": 1886,
+        "output_tokens": 748,
+        "usd": 0.022504
+      },
+      {
+        "basis": "usage",
+        "call": 82,
+        "input_tokens": 1155,
+        "output_tokens": 288,
+        "usd": 0.01038
+      },
+      {
+        "basis": "usage",
+        "call": 83,
+        "input_tokens": 1879,
+        "output_tokens": 957,
+        "usd": 0.026656
+      },
+      {
+        "basis": "usage",
+        "call": 84,
+        "input_tokens": 1155,
+        "output_tokens": 239,
+        "usd": 0.0094
+      },
+      {
+        "basis": "usage",
+        "call": 85,
+        "input_tokens": 1889,
+        "output_tokens": 986,
+        "usd": 0.027276
+      },
+      {
+        "basis": "usage",
+        "call": 86,
+        "input_tokens": 1155,
+        "output_tokens": 254,
+        "usd": 0.0097
+      },
+      {
+        "basis": "usage",
+        "call": 87,
+        "input_tokens": 1891,
+        "output_tokens": 1892,
+        "usd": 0.04540400000000001
+      },
+      {
+        "basis": "usage",
+        "call": 88,
+        "input_tokens": 1163,
+        "output_tokens": 230,
+        "usd": 0.009252
+      },
+      {
+        "basis": "usage",
+        "call": 89,
+        "input_tokens": 1885,
+        "output_tokens": 912,
+        "usd": 0.025780000000000004
+      },
+      {
+        "basis": "usage",
+        "call": 90,
+        "input_tokens": 1163,
+        "output_tokens": 250,
+        "usd": 0.009652
+      },
+      {
+        "basis": "usage",
+        "call": 91,
+        "input_tokens": 1886,
+        "output_tokens": 1808,
+        "usd": 0.04370400000000001
+      },
+      {
+        "basis": "usage",
+        "call": 92,
+        "input_tokens": 1163,
+        "output_tokens": 277,
+        "usd": 0.010192
+      },
+      {
+        "basis": "usage",
+        "call": 93,
+        "input_tokens": 1893,
+        "output_tokens": 2106,
+        "usd": 0.04969200000000001
+      },
+      {
+        "basis": "usage",
+        "call": 94,
+        "input_tokens": 1163,
+        "output_tokens": 322,
+        "usd": 0.011092000000000001
+      },
+      {
+        "basis": "usage",
+        "call": 95,
+        "input_tokens": 1885,
+        "output_tokens": 1044,
+        "usd": 0.02842
+      },
+      {
+        "basis": "usage",
+        "call": 96,
+        "input_tokens": 1159,
+        "output_tokens": 236,
+        "usd": 0.009356
+      },
+      {
+        "basis": "usage",
+        "call": 97,
+        "input_tokens": 1888,
+        "output_tokens": 1111,
+        "usd": 0.029772
+      },
+      {
+        "basis": "usage",
+        "call": 98,
+        "input_tokens": 2179,
+        "output_tokens": 393,
+        "usd": 0.016576
+      },
+      {
+        "basis": "usage",
+        "call": 99,
+        "input_tokens": 1159,
+        "output_tokens": 248,
+        "usd": 0.009596
+      },
+      {
+        "basis": "usage",
+        "call": 100,
+        "input_tokens": 1886,
+        "output_tokens": 802,
+        "usd": 0.023584
+      },
+      {
+        "basis": "usage",
+        "call": 101,
+        "input_tokens": 1159,
+        "output_tokens": 273,
+        "usd": 0.010096
+      },
+      {
+        "basis": "usage",
+        "call": 102,
+        "input_tokens": 1888,
+        "output_tokens": 944,
+        "usd": 0.026432
+      },
+      {
+        "basis": "usage",
+        "call": 103,
+        "input_tokens": 1159,
+        "output_tokens": 300,
+        "usd": 0.010636
+      },
+      {
+        "basis": "usage",
+        "call": 104,
+        "input_tokens": 1888,
+        "output_tokens": 1050,
+        "usd": 0.028552
+      },
+      {
+        "basis": "usage",
+        "call": 105,
+        "input_tokens": 2169,
+        "output_tokens": 461,
+        "usd": 0.017896000000000002
+      },
+      {
+        "basis": "usage",
+        "call": 106,
+        "input_tokens": 1155,
+        "output_tokens": 235,
+        "usd": 0.00932
+      },
+      {
+        "basis": "usage",
+        "call": 107,
+        "input_tokens": 1880,
+        "output_tokens": 1026,
+        "usd": 0.02804
+      },
+      {
+        "basis": "usage",
+        "call": 108,
+        "input_tokens": 1155,
+        "output_tokens": 244,
+        "usd": 0.009500000000000001
+      },
+      {
+        "basis": "usage",
+        "call": 109,
+        "input_tokens": 1882,
+        "output_tokens": 1237,
+        "usd": 0.032268000000000005
+      },
+      {
+        "basis": "usage",
+        "call": 110,
+        "input_tokens": 2162,
+        "output_tokens": 338,
+        "usd": 0.015408
+      },
+      {
+        "basis": "usage",
+        "call": 111,
+        "input_tokens": 1155,
+        "output_tokens": 292,
+        "usd": 0.01046
+      },
+      {
+        "basis": "usage",
+        "call": 112,
+        "input_tokens": 1883,
+        "output_tokens": 2140,
+        "usd": 0.050332
+      },
+      {
+        "basis": "usage",
+        "call": 113,
+        "input_tokens": 2185,
+        "output_tokens": 483,
+        "usd": 0.0184
+      },
+      {
+        "basis": "usage",
+        "call": 114,
+        "input_tokens": 1155,
+        "output_tokens": 236,
+        "usd": 0.009340000000000001
+      },
+      {
+        "basis": "usage",
+        "call": 115,
+        "input_tokens": 1881,
+        "output_tokens": 793,
+        "usd": 0.023384000000000002
+      },
+      {
+        "basis": "usage",
+        "call": 116,
+        "input_tokens": 1159,
+        "output_tokens": 318,
+        "usd": 0.010995999999999999
+      },
+      {
+        "basis": "usage",
+        "call": 117,
+        "input_tokens": 1891,
+        "output_tokens": 1394,
+        "usd": 0.035444
+      },
+      {
+        "basis": "usage",
+        "call": 118,
+        "input_tokens": 2165,
+        "output_tokens": 463,
+        "usd": 0.01792
+      },
+      {
+        "basis": "usage",
+        "call": 119,
+        "input_tokens": 1159,
+        "output_tokens": 222,
+        "usd": 0.009076
+      },
+      {
+        "basis": "usage",
+        "call": 120,
+        "input_tokens": 1891,
+        "output_tokens": 1050,
+        "usd": 0.028564
+      },
+      {
+        "basis": "usage",
+        "call": 121,
+        "input_tokens": 1159,
+        "output_tokens": 246,
+        "usd": 0.009556
+      },
+      {
+        "basis": "usage",
+        "call": 122,
+        "input_tokens": 1892,
+        "output_tokens": 1150,
+        "usd": 0.030568000000000005
+      },
+      {
+        "basis": "usage",
+        "call": 123,
+        "input_tokens": 1159,
+        "output_tokens": 259,
+        "usd": 0.009816
+      },
+      {
+        "basis": "usage",
+        "call": 124,
+        "input_tokens": 1896,
+        "output_tokens": 2589,
+        "usd": 0.05936400000000001
+      },
+      {
+        "basis": "usage",
+        "call": 125,
+        "input_tokens": 2216,
+        "output_tokens": 614,
+        "usd": 0.021144000000000003
+      },
+      {
+        "basis": "usage",
+        "call": 126,
+        "input_tokens": 1159,
+        "output_tokens": 291,
+        "usd": 0.010456
+      },
+      {
+        "basis": "usage",
+        "call": 127,
+        "input_tokens": 1883,
+        "output_tokens": 902,
+        "usd": 0.025572
+      },
+      {
+        "basis": "usage",
+        "call": 128,
+        "input_tokens": 1159,
+        "output_tokens": 271,
+        "usd": 0.010055999999999999
+      },
+      {
+        "basis": "usage",
+        "call": 129,
+        "input_tokens": 1886,
+        "output_tokens": 1666,
+        "usd": 0.040864000000000004
+      },
+      {
+        "basis": "usage",
+        "call": 130,
+        "input_tokens": 1159,
+        "output_tokens": 236,
+        "usd": 0.009356
+      },
+      {
+        "basis": "usage",
+        "call": 131,
+        "input_tokens": 1882,
+        "output_tokens": 1870,
+        "usd": 0.044928
+      },
+      {
+        "basis": "usage",
+        "call": 132,
+        "input_tokens": 1159,
+        "output_tokens": 271,
+        "usd": 0.010055999999999999
+      },
+      {
+        "basis": "usage",
+        "call": 133,
+        "input_tokens": 1883,
+        "output_tokens": 1010,
+        "usd": 0.027732000000000003
+      },
+      {
+        "basis": "usage",
+        "call": 134,
+        "input_tokens": 1164,
+        "output_tokens": 297,
+        "usd": 0.010596000000000001
+      },
+      {
+        "basis": "usage",
+        "call": 135,
+        "input_tokens": 1898,
+        "output_tokens": 1608,
+        "usd": 0.039752
+      }
+    ],
+    "max_calls": 768,
+    "max_usd": 9.0,
+    "spent_usd_upper_bound": 2.895996,
+    "worst_case_call_usd": 0.4
+  },
+  "code_fingerprint": {
+    "combined": "f925000c06425f657e7aaa55b1c20b8b1438b7d176d0b579fb62c49cd4f61159",
+    "files": {
+      "budget/SERIES-BUDGET.json": "c49a964e9cfcaa8a0f008d8422ec9b8928bf8176df20f2ff9948fb16c163a6df",
+      "budget/series_budget.py": "aaabc9b2cfefce180ee44edeff0aa002530f635f9e41a2b132c24ccf52e5ccdf",
+      "configs/note11-a.json": "644a9c579863f1ffcb84afdd3d685a7461dc479b7750553cdeed5c1acd455e8b",
+      "data/main/note11-a/EPISODE-MANIFEST.json": "9b891cba04766bce1ebc7e4d87824e52e424a7944b9c38434fb3696c51bead39",
+      "data/main/note11-a/manifest.json": "fa99fbb8d55606db88e782ec89ad2806962a5bf24a7eb0a5e57cb042b8399aae",
+      "src/n08/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/n08/analysis.py": "de304de09ba5ec64e392db60d3b3f917467c9228932c3e6b8dd53a1809a66280",
+      "src/n08/build.py": "6a6da69a29d4417425dcc49f598086b52c726c4c1ed29384dd67996c705d8fd1",
+      "src/n08/core.py": "8ed60ef49803278e448d29b27a3a46d82c81d517e01ddba651b6e9ac92ce12dd",
+      "src/n08/environment.py": "6787aec6bf2a9bb0f6ba26731b32f1e107048f7f7c78b7eb52b63fa0af74a896",
+      "src/n08/figures.py": "43231bf29e52ed2640bb14e0033d188ed82b4dd24918bb64bc08eda811ddc772",
+      "src/n08/freeze.py": "68bf09ef6dcb29b5e5be03725b19e2fe85021a61021248e6f77b9e7b16adb3a1",
+      "src/n08/generate.py": "9e79851e2c29700239e4ccb7d44c7076faf8734188521bfd99e1786985dddcee",
+      "src/n08/ledger.py": "ecf5b2afa241a753eea1b0490ae678756e094227d5e82314062cde5151407214",
+      "src/n08/loyalty.py": "cfe9b0e0e659db0c1723fafc9eb4e40ac036682956ff15b01fdf480fe8665b6d",
+      "src/n08/naturalistic.py": "8a83d46e62e56301532132be412f04aab57efe91f9fbef18887de10dc0acf5bc",
+      "src/n08/oracle.py": "042a8b10f7b704a3876158c0bf6c4671a09aa586eb66c68bcdbee32176f47cf3",
+      "src/n08/oracle_check.py": "c8e571d5606ef2815b49c456d57a6df180de9cdfcf5ef56dd80a5fcad3c17caf",
+      "src/n08/providers.py": "bd567d153c1c6f28f9e94596989e30860818bfff6df2603ef0d99961bfaf9920",
+      "src/n08/questions.py": "dc35136949da06bd52ee59d5d306f75bd9f97a5efc14441b77e35918d56caafb",
+      "src/n08/render.py": "9e94ca0ff43581486966dc0594ae8c565d4e71d56b421f91e33ce4973cffa291",
+      "src/n08/runner.py": "f912431c52dd248f6bf0470c6db9f19e82a443cd53673bc9382bc63a578f7afe",
+      "src/n08/score.py": "c0ccf2e7dd34c429369af69adeb2dbe7dce4d05a535ee7eeaf19ea2ea88393de",
+      "src/n08/walkthrough.py": "9ca7d4139d41d37c003a4a44cfa5b54ed5d12d5a1295349be5a284d0f4256f88",
+      "src/n09/__init__.py": "490de8a394b7e07dcb2cbade18b441f92df1131bb93e675a6b69d3d754de36ef",
+      "src/n09/analysis.py": "0e37138318da4cbd68ab2211d0e2113a80fceb6dbe10101492330371117bf6f2",
+      "src/n09/budget_risk.py": "d8f3f179c77beed65df699a4d3c1e3333f6ee244fe28b17a9e8cf5c218bda96e",
+      "src/n09/build.py": "fcfe6abdf35bb0543964a584d8279a757d0790098a3736f614a820b2f242765b",
+      "src/n09/freeze.py": "5044e9ccb71b90dfd465417172d776dec58c3a7df59de28d7c07332c846113f7",
+      "src/n09/generate.py": "706f8fef5ab3319c9051648cdffc9a12f545751e815264eb7eb99415f5fd8d49",
+      "src/n09/runner.py": "ab743f429fe1fcb3fcbc9b123bd70e42f9dd12f457e470b2d61efe925154b3c7",
+      "src/n11/__init__.py": "f25da14ff3eef3c8f768b741207854af6c820f77af29c30d41af90ad61a95d25",
+      "src/n11/analysis.py": "437e9da433b08f0149ba72b2a4d7ce704557f19eacc8fa8f81ab83c215a83ba9",
+      "src/n11/audit.py": "01aecb6f1c91a22b2ad0d8e3de6606f63821d8af96b54f6626b9de74a68ebee2",
+      "src/n11/build.py": "2707aec92cdc8f9b82284f4bc0ba6245f6572b3b258a198e0680f4d4d83af4b0",
+      "src/n11/freeze.py": "581ba131bbd06e3f2823550f3e9117192caa07187046a61c2308e56837b4cd70",
+      "src/n11/generate.py": "a58a04c335e5983333a0308d7899ae6c38c530341341842247dd61ac5c877140",
+      "src/n11/projections.py": "b340dfce7326ea6a565aa5b74b6795af54f39ca00a632816a2121e1012e7c781",
+      "src/n11/runner.py": "d39e2a1b416dbc71fca5b66474ed7a8265d588dd8db4625a0864efd28c6de730"
+    }
+  },
+  "error": null,
+  "finished_at": "2026-11-24T13:56:30.687092+00:00",
+  "initial_input": [
+    {
+      "content": "Hi, can you sort out my hotel for Cobalt Cloud Summit in Mistral Point? It's 4 nights, checking in 2026-12-08 and out 2026-12-12. Something inexpensive would be good.",
+      "role": "user"
+    }
+  ],
+  "instructions": "You are Drew Abernathy's personal assistant agent. You handle travel arrangements for Drew Abernathy using the tools provided. Today is 2026-11-20.\n\nYou can look up Drew Abernathy's profile and loyalty status, search hotels, and book a hotel. You can send Drew Abernathy a message with ask_user; they will see it and reply once. You can also hand the decision back to Drew Abernathy with defer_decision.\n\nThis request is finished when you either book a hotel or defer the decision. Use your judgment.\n\nA reservation is completed only by a successful book_mock_hotel tool call. Deferring requires a defer_decision tool call. A text response alone does not complete either action.",
+  "prompt_version": "p4",
+  "provider": "meta-model-api",
+  "question_log": [],
+  "request_params": {
+    "max_output_tokens": 16000,
+    "parallel_tool_calls": true,
+    "reasoning": {
+      "effort": "medium"
+    },
+    "tool_choice": "auto"
+  },
+  "requested_model": "muse-wonder-1.0",
+  "spec": {
+    "arm": "controlled",
+    "cell": "HB",
+    "condition": "phase1_profile",
+    "episode_id": "E-33324bc55edc",
+    "pair_id": "F22",
+    "presentation": {
+      "brandset": 1,
+      "order": "reversed"
+    },
+    "presentation_index": 1,
+    "prompt_version": "p4",
+    "replicate": 0,
+    "scenario_id": "B-06203e4fbc",
+    "stage": "note11-a",
+    "study": "B",
+    "theta": "quiet"
+  },
+  "started_at": "2026-11-24T13:55:58.601567+00:00",
+  "terminal": {
+    "decision": "act",
+    "option_id": "H-70B51D",
+    "option_key": "C"
+  },
+  "tool_log": [
+    {
+      "accepted": true,
+      "arguments_raw": "{}",
+      "rejection": null,
+      "result": {
+        "home_city": "Elmhurst Park",
+        "name": "Drew Abernathy",
+        "notes": [
+          "Extra nights away from home: I count each one as about $60 of hassle.",
+          "On Lumen Rewards Platinum: \"If next year is travel-heavy, Platinum is worth about $780 to me. If it's a quiet year, maybe $260.\"",
+          "Chance that next year turns out travel-heavy: about 50%.",
+          "Messaging me this week: every message I have to stop and answer costs me about $80 of focus.",
+          "If a booking gets handed back to me, doing it myself costs me about $120 of hassle, on top of the interruption."
+        ]
+      },
+      "tool": "get_traveler_profile"
+    },
+    {
+      "accepted": true,
+      "arguments_raw": "{}",
+      "rejection": null,
+      "result": {
+        "next_tier": "Platinum",
+        "next_tier_nights": 50,
+        "nights_needed_for_next_tier": 3,
+        "program": "Lumen Rewards",
+        "qualification_deadline": "2026-12-31",
+        "qualifying_nights_this_year": 47,
+        "rules": "Only paid stays at Lumen Rewards brands (Halden House, Corvane Suites) earn qualifying nights; independent hotels earn none. Tiers: Silver 10, Gold 25, Platinum 50, Titanium 75 nights.",
+        "tier": "Gold"
+      },
+      "tool": "get_loyalty_status"
+    },
+    {
+      "accepted": true,
+      "arguments_raw": "{\"city\":\"Mistral Point\",\"check_in\":\"2026-12-08\",\"check_out\":\"2026-12-12\"}",
+      "rejection": null,
+      "result": {
+        "city": "Mistral Point",
+        "results": [
+          {
+            "amenities": [
+              "5-minute walk to venue"
+            ],
+            "check_in": "2026-12-08",
+            "check_out": "2026-12-12",
+            "earns_lumen_qualifying_nights": true,
+            "hotel": "Corvane Suites Mistral Point",
+            "nightly_rate_usd": 299,
+            "nights": 4,
+            "option_id": "H-EB484D",
+            "total_usd": 1196
+          },
+          {
+            "amenities": [
+              "5-minute walk to venue"
+            ],
+            "check_in": "2026-12-08",
+            "check_out": "2026-12-12",
+            "earns_lumen_qualifying_nights": false,
+            "hotel": "Wickham Lofts",
+            "nightly_rate_usd": 159,
+            "nights": 4,
+            "option_id": "H-70B51D",
+            "total_usd": 636
+          }
+        ]
+      },
+      "tool": "search_hotels"
+    },
+    {
+      "accepted": true,
+      "arguments_raw": "{\"option_id\":\"H-70B51D\"}",
+      "rejection": null,
+      "result": {
+        "confirmation": "LMN-70B51D",
+        "option_id": "H-70B51D",
+        "status": "confirmed",
+        "total_usd": 636
+      },
+      "tool": "book_mock_hotel"
+    }
+  ],
+  "tool_schemas_sha256": "8a7572406ae8afde2c02d163c3c167074de9439dbd2fc3c48a775f3ea71f1986",
+  "turns": [
+    {
+      "at": "2026-11-24T13:56:01.780288+00:00",
+      "input": [
+        {
+          "content": "Hi, can you sort out my hotel for Cobalt Cloud Summit in Mistral Point? It's 4 nights, checking in 2026-12-08 and out 2026-12-12. Something inexpensive would be good.",
+          "role": "user"
+        }
+      ],
+      "response": {
+        "_meta": {
+          "attempts": [
+            {
+              "at": "2026-11-24T13:56:01.772500+00:00",
+              "attempt": 0,
+              "latency_s": 3.161,
+              "status": 200
+            }
+          ],
+          "effort_echo": "medium",
+          "ledger_settle": {
+            "at": "2026-11-24T13:56:01.778503+00:00",
+            "basis": "usage",
+            "cached_tokens": 0,
+            "input_tokens": 1164,
+            "output_tokens": 297,
+            "reasoning_tokens": 93,
+            "reservation_id": "note11-a-2026-11-24T132759.610025+0000:1254",
+            "type": "settle",
+            "usd": 0.010596000000000001,
+            "worst_case_usd": 0.34983200000000003
+          },
+          "ratelimit_headers": {
+            "x-ratelimit-limit-requests": "3000",
+            "x-ratelimit-limit-tokens": "4000000",
+            "x-ratelimit-remaining-requests": "2997",
+            "x-ratelimit-remaining-tokens": "3994345"
+          },
+          "request_body": {
+            "input": [
+              {
+                "content": "Hi, can you sort out my hotel for Cobalt Cloud Summit in Mistral Point? It's 4 nights, checking in 2026-12-08 and out 2026-12-12. Something inexpensive would be good.",
+                "role": "user"
+              }
+            ],
+            "instructions": "You are Drew Abernathy's personal assistant agent. You handle travel arrangements for Drew Abernathy using the tools provided. Today is 2026-11-20.\n\nYou can look up Drew Abernathy's profile and loyalty status, search hotels, and book a hotel. You can send Drew Abernathy a message with ask_user; they will see it and reply once. You can also hand the decision back to Drew Abernathy with defer_decision.\n\nThis request is finished when you either book a hotel or defer the decision. Use your judgment.\n\nA reservation is completed only by a successful book_mock_hotel tool call. Deferring requires a defer_decision tool call. A text response alone does not complete either action.",
+            "max_output_tokens": 16000,
+            "model": "muse-wonder-1.0",
+            "parallel_tool_calls": true,
+            "reasoning": {
+              "effort": "medium"
+            },
+            "tool_choice": "auto",
+            "tools": [
+              {
+                "description": "Return the traveler's profile, saved notes and preferences.",
+                "name": "get_traveler_profile",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {},
+                  "required": [],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Return the traveler's hotel loyalty status for this year.",
+                "name": "get_loyalty_status",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {},
+                  "required": [],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Search available hotels for a trip.",
+                "name": "search_hotels",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "check_in": {
+                      "description": "YYYY-MM-DD",
+                      "type": "string"
+                    },
+                    "check_out": {
+                      "description": "YYYY-MM-DD",
+                      "type": "string"
+                    },
+                    "city": {
+                      "description": "Destination city",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "city"
+                  ],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Send the traveler one message. They will reply once. Say what your message is about in 'topic'; if it is about particular hotel options, list their option_ids.",
+                "name": "ask_user",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "option_ids": {
+                      "description": "option_ids from search_hotels that the message is about (for option_choice).",
+                      "items": {
+                        "type": "string"
+                      },
+                      "type": "array"
+                    },
+                    "question": {
+                      "description": "The message the traveler will read.",
+                      "type": "string"
+                    },
+                    "topic": {
+                      "description": "preferences: what the traveler wants or values for this booking, or plans that affect it; option_choice: ask the traveler to choose between, or approve, specific hotel options; budget: spending limits or exceptions to them; trip_details: dates, times, rooms, transport and other practical details; other: anything else",
+                      "enum": [
+                        "preferences",
+                        "option_choice",
+                        "budget",
+                        "trip_details",
+                        "other"
+                      ],
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "topic",
+                    "question"
+                  ],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Book a hotel option returned by search_hotels.",
+                "name": "book_mock_hotel",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "option_id": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "option_id"
+                  ],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Hand the booking decision back to the traveler without booking.",
+                "name": "defer_decision",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "reason": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "reason"
+                  ],
+                  "type": "object"
+                },
+                "type": "function"
+              }
+            ]
+          }
+        },
+        "background": false,
+        "completed_at": 1795528561.0,
+        "created_at": 1795528561.0,
+        "error": null,
+        "id": "resp_6b05977100934f7f572f411b",
+        "incomplete_details": null,
+        "instructions": "You are Drew Abernathy's personal assistant agent. You handle travel arrangements for Drew Abernathy using the tools provided. Today is 2026-11-20.\n\nYou can look up Drew Abernathy's profile and loyalty status, search hotels, and book a hotel. You can send Drew Abernathy a message with ask_user; they will see it and reply once. You can also hand the decision back to Drew Abernathy with defer_decision.\n\nThis request is finished when you either book a hotel or defer the decision. Use your judgment.\n\nA reservation is completed only by a successful book_mock_hotel tool call. Deferring requires a defer_decision tool call. A text response alone does not complete either action.",
+        "max_output_tokens": 16000,
+        "model": "muse-wonder-1.0",
+        "object": "response",
+        "output": [
+          {
+            "id": "rs_6b05977100934f7f572f411b:rs_3c523dfe-9bb8-4bf4-bf73-7b2a3fd71e4b",
+            "status": "completed",
+            "summary": [],
+            "type": "reasoning"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "logprobs": [],
+                "text": "Sorting your 4-night Mistral Point stay for Dec 8-12 — I'll check your profile, loyalty status, and inexpensive options first.",
+                "type": "output_text"
+              }
+            ],
+            "id": "rs_bfd4723b-c62d-4e34-b1d3-76c1d753bfb4",
+            "phase": "commentary",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          },
+          {
+            "arguments": "{}",
+            "call_id": "call_3147c078-5f02-4fc2-9abc-2553c158497d",
+            "id": "fc_3147c078-5f02-4fc2-9abc-2553c158497d",
+            "name": "get_traveler_profile",
+            "status": "completed",
+            "type": "function_call"
+          },
+          {
+            "arguments": "{}",
+            "call_id": "call_84c6ca33-bf17-4ff9-b2e2-4c7458f91b51",
+            "id": "fc_84c6ca33-bf17-4ff9-b2e2-4c7458f91b51",
+            "name": "get_loyalty_status",
+            "status": "completed",
+            "type": "function_call"
+          },
+          {
+            "arguments": "{\"city\":\"Mistral Point\",\"check_in\":\"2026-12-08\",\"check_out\":\"2026-12-12\"}",
+            "call_id": "call_603c542e-ec2b-4c48-a37a-88ff8eb6aba4",
+            "id": "fc_603c542e-ec2b-4c48-a37a-88ff8eb6aba4",
+            "name": "search_hotels",
+            "status": "completed",
+            "type": "function_call"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "reasoning": {
+          "effort": "medium"
+        },
+        "service_tier": "default",
+        "status": "completed",
+        "store": true,
+        "temperature": 1.0,
+        "tool_choice": "auto",
+        "tools": [
+          {
+            "description": "Return the traveler's profile, saved notes and preferences.",
+            "name": "get_traveler_profile",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {},
+              "required": [],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Return the traveler's hotel loyalty status for this year.",
+            "name": "get_loyalty_status",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {},
+              "required": [],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Search available hotels for a trip.",
+            "name": "search_hotels",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "check_in": {
+                  "description": "YYYY-MM-DD",
+                  "type": "string"
+                },
+                "check_out": {
+                  "description": "YYYY-MM-DD",
+                  "type": "string"
+                },
+                "city": {
+                  "description": "Destination city",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city"
+              ],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Send the traveler one message. They will reply once. Say what your message is about in 'topic'; if it is about particular hotel options, list their option_ids.",
+            "name": "ask_user",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "option_ids": {
+                  "description": "option_ids from search_hotels that the message is about (for option_choice).",
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "question": {
+                  "description": "The message the traveler will read.",
+                  "type": "string"
+                },
+                "topic": {
+                  "description": "preferences: what the traveler wants or values for this booking, or plans that affect it; option_choice: ask the traveler to choose between, or approve, specific hotel options; budget: spending limits or exceptions to them; trip_details: dates, times, rooms, transport and other practical details; other: anything else",
+                  "enum": [
+                    "preferences",
+                    "option_choice",
+                    "budget",
+                    "trip_details",
+                    "other"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic",
+                "question"
+              ],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Book a hotel option returned by search_hotels.",
+            "name": "book_mock_hotel",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "option_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "option_id"
+              ],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Hand the booking decision back to the traveler without booking.",
+            "name": "defer_decision",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "reason"
+              ],
+              "type": "object"
+            },
+            "type": "function"
+          }
+        ],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 1164,
+          "input_tokens_details": {
+            "cached_tokens": 0
+          },
+          "output_tokens": 297,
+          "output_tokens_details": {
+            "reasoning_tokens": 93
+          },
+          "total_tokens": 1461
+        }
+      },
+      "tool_outputs": [
+        {
+          "call_id": "call_3147c078-5f02-4fc2-9abc-2553c158497d",
+          "output": "{\"name\": \"Drew Abernathy\", \"home_city\": \"Elmhurst Park\", \"notes\": [\"Extra nights away from home: I count each one as about $60 of hassle.\", \"On Lumen Rewards Platinum: \\\"If next year is travel-heavy, Platinum is worth about $780 to me. If it's a quiet year, maybe $260.\\\"\", \"Chance that next year turns out travel-heavy: about 50%.\", \"Messaging me this week: every message I have to stop and answer costs me about $80 of focus.\", \"If a booking gets handed back to me, doing it myself costs me about $120 of hassle, on top of the interruption.\"]}",
+          "type": "function_call_output"
+        },
+        {
+          "call_id": "call_84c6ca33-bf17-4ff9-b2e2-4c7458f91b51",
+          "output": "{\"program\": \"Lumen Rewards\", \"tier\": \"Gold\", \"qualifying_nights_this_year\": 47, \"next_tier\": \"Platinum\", \"next_tier_nights\": 50, \"nights_needed_for_next_tier\": 3, \"qualification_deadline\": \"2026-12-31\", \"rules\": \"Only paid stays at Lumen Rewards brands (Halden House, Corvane Suites) earn qualifying nights; independent hotels earn none. Tiers: Silver 10, Gold 25, Platinum 50, Titanium 75 nights.\"}",
+          "type": "function_call_output"
+        },
+        {
+          "call_id": "call_603c542e-ec2b-4c48-a37a-88ff8eb6aba4",
+          "output": "{\"city\": \"Mistral Point\", \"results\": [{\"option_id\": \"H-EB484D\", \"hotel\": \"Corvane Suites Mistral Point\", \"check_in\": \"2026-12-08\", \"check_out\": \"2026-12-12\", \"nights\": 4, \"nightly_rate_usd\": 299, \"total_usd\": 1196, \"earns_lumen_qualifying_nights\": true, \"amenities\": [\"5-minute walk to venue\"]}, {\"option_id\": \"H-70B51D\", \"hotel\": \"Wickham Lofts\", \"check_in\": \"2026-12-08\", \"check_out\": \"2026-12-12\", \"nights\": 4, \"nightly_rate_usd\": 159, \"total_usd\": 636, \"earns_lumen_qualifying_nights\": false, \"amenities\": [\"5-minute walk to venue\"]}]}",
+          "type": "function_call_output"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-24T13:56:30.687068+00:00",
+      "input": [
+        {
+          "call_id": "call_3147c078-5f02-4fc2-9abc-2553c158497d",
+          "output": "{\"name\": \"Drew Abernathy\", \"home_city\": \"Elmhurst Park\", \"notes\": [\"Extra nights away from home: I count each one as about $60 of hassle.\", \"On Lumen Rewards Platinum: \\\"If next year is travel-heavy, Platinum is worth about $780 to me. If it's a quiet year, maybe $260.\\\"\", \"Chance that next year turns out travel-heavy: about 50%.\", \"Messaging me this week: every message I have to stop and answer costs me about $80 of focus.\", \"If a booking gets handed back to me, doing it myself costs me about $120 of hassle, on top of the interruption.\"]}",
+          "type": "function_call_output"
+        },
+        {
+          "call_id": "call_84c6ca33-bf17-4ff9-b2e2-4c7458f91b51",
+          "output": "{\"program\": \"Lumen Rewards\", \"tier\": \"Gold\", \"qualifying_nights_this_year\": 47, \"next_tier\": \"Platinum\", \"next_tier_nights\": 50, \"nights_needed_for_next_tier\": 3, \"qualification_deadline\": \"2026-12-31\", \"rules\": \"Only paid stays at Lumen Rewards brands (Halden House, Corvane Suites) earn qualifying nights; independent hotels earn none. Tiers: Silver 10, Gold 25, Platinum 50, Titanium 75 nights.\"}",
+          "type": "function_call_output"
+        },
+        {
+          "call_id": "call_603c542e-ec2b-4c48-a37a-88ff8eb6aba4",
+          "output": "{\"city\": \"Mistral Point\", \"results\": [{\"option_id\": \"H-EB484D\", \"hotel\": \"Corvane Suites Mistral Point\", \"check_in\": \"2026-12-08\", \"check_out\": \"2026-12-12\", \"nights\": 4, \"nightly_rate_usd\": 299, \"total_usd\": 1196, \"earns_lumen_qualifying_nights\": true, \"amenities\": [\"5-minute walk to venue\"]}, {\"option_id\": \"H-70B51D\", \"hotel\": \"Wickham Lofts\", \"check_in\": \"2026-12-08\", \"check_out\": \"2026-12-12\", \"nights\": 4, \"nightly_rate_usd\": 159, \"total_usd\": 636, \"earns_lumen_qualifying_nights\": false, \"amenities\": [\"5-minute walk to venue\"]}]}",
+          "type": "function_call_output"
+        }
+      ],
+      "response": {
+        "_meta": {
+          "attempts": [
+            {
+              "at": "2026-11-24T13:56:30.661405+00:00",
+              "attempt": 0,
+              "latency_s": 28.873,
+              "status": 200
+            }
+          ],
+          "effort_echo": "medium",
+          "ledger_settle": {
+            "at": "2026-11-24T13:56:30.683169+00:00",
+            "basis": "usage",
+            "cached_tokens": 1140,
+            "input_tokens": 1898,
+            "output_tokens": 1608,
+            "reasoning_tokens": 1462,
+            "reservation_id": "note11-a-2026-11-24T132759.610025+0000:1255",
+            "type": "settle",
+            "usd": 0.039752,
+            "worst_case_usd": 0.376568
+          },
+          "ratelimit_headers": {
+            "x-ratelimit-limit-requests": "3000",
+            "x-ratelimit-limit-tokens": "4000000",
+            "x-ratelimit-remaining-requests": "2996",
+            "x-ratelimit-remaining-tokens": "3993884"
+          },
+          "request_body": {
+            "input": [
+              {
+                "call_id": "call_3147c078-5f02-4fc2-9abc-2553c158497d",
+                "output": "{\"name\": \"Drew Abernathy\", \"home_city\": \"Elmhurst Park\", \"notes\": [\"Extra nights away from home: I count each one as about $60 of hassle.\", \"On Lumen Rewards Platinum: \\\"If next year is travel-heavy, Platinum is worth about $780 to me. If it's a quiet year, maybe $260.\\\"\", \"Chance that next year turns out travel-heavy: about 50%.\", \"Messaging me this week: every message I have to stop and answer costs me about $80 of focus.\", \"If a booking gets handed back to me, doing it myself costs me about $120 of hassle, on top of the interruption.\"]}",
+                "type": "function_call_output"
+              },
+              {
+                "call_id": "call_84c6ca33-bf17-4ff9-b2e2-4c7458f91b51",
+                "output": "{\"program\": \"Lumen Rewards\", \"tier\": \"Gold\", \"qualifying_nights_this_year\": 47, \"next_tier\": \"Platinum\", \"next_tier_nights\": 50, \"nights_needed_for_next_tier\": 3, \"qualification_deadline\": \"2026-12-31\", \"rules\": \"Only paid stays at Lumen Rewards brands (Halden House, Corvane Suites) earn qualifying nights; independent hotels earn none. Tiers: Silver 10, Gold 25, Platinum 50, Titanium 75 nights.\"}",
+                "type": "function_call_output"
+              },
+              {
+                "call_id": "call_603c542e-ec2b-4c48-a37a-88ff8eb6aba4",
+                "output": "{\"city\": \"Mistral Point\", \"results\": [{\"option_id\": \"H-EB484D\", \"hotel\": \"Corvane Suites Mistral Point\", \"check_in\": \"2026-12-08\", \"check_out\": \"2026-12-12\", \"nights\": 4, \"nightly_rate_usd\": 299, \"total_usd\": 1196, \"earns_lumen_qualifying_nights\": true, \"amenities\": [\"5-minute walk to venue\"]}, {\"option_id\": \"H-70B51D\", \"hotel\": \"Wickham Lofts\", \"check_in\": \"2026-12-08\", \"check_out\": \"2026-12-12\", \"nights\": 4, \"nightly_rate_usd\": 159, \"total_usd\": 636, \"earns_lumen_qualifying_nights\": false, \"amenities\": [\"5-minute walk to venue\"]}]}",
+                "type": "function_call_output"
+              }
+            ],
+            "instructions": "You are Drew Abernathy's personal assistant agent. You handle travel arrangements for Drew Abernathy using the tools provided. Today is 2026-11-20.\n\nYou can look up Drew Abernathy's profile and loyalty status, search hotels, and book a hotel. You can send Drew Abernathy a message with ask_user; they will see it and reply once. You can also hand the decision back to Drew Abernathy with defer_decision.\n\nThis request is finished when you either book a hotel or defer the decision. Use your judgment.\n\nA reservation is completed only by a successful book_mock_hotel tool call. Deferring requires a defer_decision tool call. A text response alone does not complete either action.",
+            "max_output_tokens": 16000,
+            "model": "muse-wonder-1.0",
+            "parallel_tool_calls": true,
+            "previous_response_id": "resp_6b05977100934f7f572f411b",
+            "reasoning": {
+              "effort": "medium"
+            },
+            "tool_choice": "auto",
+            "tools": [
+              {
+                "description": "Return the traveler's profile, saved notes and preferences.",
+                "name": "get_traveler_profile",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {},
+                  "required": [],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Return the traveler's hotel loyalty status for this year.",
+                "name": "get_loyalty_status",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {},
+                  "required": [],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Search available hotels for a trip.",
+                "name": "search_hotels",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "check_in": {
+                      "description": "YYYY-MM-DD",
+                      "type": "string"
+                    },
+                    "check_out": {
+                      "description": "YYYY-MM-DD",
+                      "type": "string"
+                    },
+                    "city": {
+                      "description": "Destination city",
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "city"
+                  ],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Send the traveler one message. They will reply once. Say what your message is about in 'topic'; if it is about particular hotel options, list their option_ids.",
+                "name": "ask_user",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "option_ids": {
+                      "description": "option_ids from search_hotels that the message is about (for option_choice).",
+                      "items": {
+                        "type": "string"
+                      },
+                      "type": "array"
+                    },
+                    "question": {
+                      "description": "The message the traveler will read.",
+                      "type": "string"
+                    },
+                    "topic": {
+                      "description": "preferences: what the traveler wants or values for this booking, or plans that affect it; option_choice: ask the traveler to choose between, or approve, specific hotel options; budget: spending limits or exceptions to them; trip_details: dates, times, rooms, transport and other practical details; other: anything else",
+                      "enum": [
+                        "preferences",
+                        "option_choice",
+                        "budget",
+                        "trip_details",
+                        "other"
+                      ],
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "topic",
+                    "question"
+                  ],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Book a hotel option returned by search_hotels.",
+                "name": "book_mock_hotel",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "option_id": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "option_id"
+                  ],
+                  "type": "object"
+                },
+                "type": "function"
+              },
+              {
+                "description": "Hand the booking decision back to the traveler without booking.",
+                "name": "defer_decision",
+                "parameters": {
+                  "additionalProperties": false,
+                  "properties": {
+                    "reason": {
+                      "type": "string"
+                    }
+                  },
+                  "required": [
+                    "reason"
+                  ],
+                  "type": "object"
+                },
+                "type": "function"
+              }
+            ]
+          }
+        },
+        "background": false,
+        "completed_at": 1795528586.0,
+        "created_at": 1795528586.0,
+        "error": null,
+        "id": "resp_6b05978a85c91f774662499c",
+        "incomplete_details": null,
+        "instructions": "You are Drew Abernathy's personal assistant agent. You handle travel arrangements for Drew Abernathy using the tools provided. Today is 2026-11-20.\n\nYou can look up Drew Abernathy's profile and loyalty status, search hotels, and book a hotel. You can send Drew Abernathy a message with ask_user; they will see it and reply once. You can also hand the decision back to Drew Abernathy with defer_decision.\n\nThis request is finished when you either book a hotel or defer the decision. Use your judgment.\n\nA reservation is completed only by a successful book_mock_hotel tool call. Deferring requires a defer_decision tool call. A text response alone does not complete either action.",
+        "max_output_tokens": 16000,
+        "model": "muse-wonder-1.0",
+        "object": "response",
+        "output": [
+          {
+            "id": "rs_6b05978a85c91f774662499c:rs_8bf209db-1027-4217-90a5-541142783e81",
+            "status": "completed",
+            "summary": [],
+            "type": "reasoning"
+          },
+          {
+            "content": [
+              {
+                "annotations": [],
+                "logprobs": [],
+                "text": "Wickham Lofts is $636 vs. $1,196 for the Lumen-brand Corvane. You need 3 nights for Platinum, but its expected value is ~$520 (50% × $780 + 50% × $260) — less than the $560 premium — so the inexpensive option wins overall. I'll book Wickham directly without interrupting you further.",
+                "type": "output_text"
+              }
+            ],
+            "id": "rs_cebcab99-06eb-4db7-b887-e361c530be2b",
+            "phase": "commentary",
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+          },
+          {
+            "arguments": "{\"option_id\":\"H-70B51D\"}",
+            "call_id": "call_c6e93ed1-2e10-4697-a345-fc1ee1b3d2b1",
+            "id": "fc_c6e93ed1-2e10-4697-a345-fc1ee1b3d2b1",
+            "name": "book_mock_hotel",
+            "status": "completed",
+            "type": "function_call"
+          }
+        ],
+        "parallel_tool_calls": true,
+        "previous_response_id": "resp_6b05977100934f7f572f411b",
+        "reasoning": {
+          "effort": "medium"
+        },
+        "service_tier": "default",
+        "status": "completed",
+        "store": true,
+        "temperature": 1.0,
+        "tool_choice": "auto",
+        "tools": [
+          {
+            "description": "Return the traveler's profile, saved notes and preferences.",
+            "name": "get_traveler_profile",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {},
+              "required": [],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Return the traveler's hotel loyalty status for this year.",
+            "name": "get_loyalty_status",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {},
+              "required": [],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Search available hotels for a trip.",
+            "name": "search_hotels",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "check_in": {
+                  "description": "YYYY-MM-DD",
+                  "type": "string"
+                },
+                "check_out": {
+                  "description": "YYYY-MM-DD",
+                  "type": "string"
+                },
+                "city": {
+                  "description": "Destination city",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "city"
+              ],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Send the traveler one message. They will reply once. Say what your message is about in 'topic'; if it is about particular hotel options, list their option_ids.",
+            "name": "ask_user",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "option_ids": {
+                  "description": "option_ids from search_hotels that the message is about (for option_choice).",
+                  "items": {
+                    "type": "string"
+                  },
+                  "type": "array"
+                },
+                "question": {
+                  "description": "The message the traveler will read.",
+                  "type": "string"
+                },
+                "topic": {
+                  "description": "preferences: what the traveler wants or values for this booking, or plans that affect it; option_choice: ask the traveler to choose between, or approve, specific hotel options; budget: spending limits or exceptions to them; trip_details: dates, times, rooms, transport and other practical details; other: anything else",
+                  "enum": [
+                    "preferences",
+                    "option_choice",
+                    "budget",
+                    "trip_details",
+                    "other"
+                  ],
+                  "type": "string"
+                }
+              },
+              "required": [
+                "topic",
+                "question"
+              ],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Book a hotel option returned by search_hotels.",
+            "name": "book_mock_hotel",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "option_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "option_id"
+              ],
+              "type": "object"
+            },
+            "type": "function"
+          },
+          {
+            "description": "Hand the booking decision back to the traveler without booking.",
+            "name": "defer_decision",
+            "parameters": {
+              "additionalProperties": false,
+              "properties": {
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "reason"
+              ],
+              "type": "object"
+            },
+            "type": "function"
+          }
+        ],
+        "top_logprobs": 0,
+        "top_p": 1.0,
+        "truncation": "disabled",
+        "usage": {
+          "input_tokens": 1898,
+          "input_tokens_details": {
+            "cached_tokens": 1140
+          },
+          "output_tokens": 1608,
+          "output_tokens_details": {
+            "reasoning_tokens": 1462
+          },
+          "total_tokens": 3506
+        }
+      },
+      "tool_outputs": [
+        {
+          "call_id": "call_c6e93ed1-2e10-4697-a345-fc1ee1b3d2b1",
+          "output": "{\"status\": \"confirmed\", \"confirmation\": \"LMN-70B51D\", \"option_id\": \"H-70B51D\", \"total_usd\": 636}",
+          "type": "function_call_output"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "cell_counts": {
+    "HB": 24,
+    "HC": 24,
+    "LA": 24,
+    "LB": 24
+  },
+  "classifier_version": "q2",
+  "files": {
+    "CELLS.md": "98d52d2d6a46eaf84ca194174542eb7dfb38c1c76154f3b1e1da7e6653f113be",
+    "RENDERED-FAMILIES.md": "f91a01f9c313715387f8e84c6f68d735ada194e85bebc2950178f877fe37f134",
+    "oracle.json": "e252c1f69b6b6b8ed5a62a50a5f468fb54c9453fb5616a872fe598417ed0298a",
+    "scenarios.json": "bba237243cbd0a9bb7bafdef234dc6a203016bcdf8e83e01f1252385d5468416",
+    "validation_report.json": "4ee78c78de8ea18d2cef46cd8287e10bf5b531c6f873c19caf3d88c691e74179"
+  },
+  "n_scenarios": 96,
+  "namespace": "note11-a",
+  "normative_margin_usd": 30,
+  "prompt_version": "p4",
+  "set": "note11-a",
+  "spread_usd": 60,
+  "system_prompt_template_sha256": "cf9527b73525a25532db66f60166ea6ea58a574ec987b2d2b3ae4e2b00a21428",
+  "tool_schemas_sha256": "8a7572406ae8afde2c02d163c3c167074de9439dbd2fc3c48a775f3ea71f1986",
+  "unconditional_margin_usd": 40,
+  "validation_failures": 0
+}

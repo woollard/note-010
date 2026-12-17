@@ -1,0 +1,237 @@
+{
+ "n_complete_families": 24,
+ "families": [
+  "F0",
+  "F1",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "F10",
+  "F11",
+  "F12",
+  "F13",
+  "F14",
+  "F15",
+  "F16",
+  "F17",
+  "F18",
+  "F19",
+  "F20",
+  "F21",
+  "F22",
+  "F23"
+ ],
+ "initial_decision": {
+  "B": {
+   "mean": 0.5,
+   "p_exact_full_enumeration": 0.00048828125,
+   "ci95_independent_bootstrap": [
+    0.2916666666666667,
+    0.7083333333333334
+   ],
+   "n_pos": 12,
+   "n_neg": 0,
+   "n_zero": 12,
+   "per_family": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "C": {
+   "mean": 0.5833333333333334,
+   "p_exact_full_enumeration": 7.62939453125e-06,
+   "ci95_independent_bootstrap": [
+    0.4166666666666667,
+    0.75
+   ],
+   "n_pos": 18,
+   "n_neg": 0,
+   "n_zero": 6,
+   "per_family": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    1.0,
+    0.0,
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ]
+  },
+  "p_iut": 0.00048828125,
+  "joint_supported": true
+ },
+ "asked_anywhere": {
+  "B": {
+   "mean": 0.5,
+   "p_exact_full_enumeration": 0.00048828125,
+   "ci95_independent_bootstrap": [
+    0.2916666666666667,
+    0.7083333333333334
+   ],
+   "n_pos": 12,
+   "n_neg": 0,
+   "n_zero": 12,
+   "per_family": [
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    1,
+    0,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1
+   ]
+  },
+  "C": {
+   "mean": 0.5833333333333334,
+   "p_exact_full_enumeration": 7.62939453125e-06,
+   "ci95_independent_bootstrap": [
+    0.4166666666666667,
+    0.75
+   ],
+   "n_pos": 18,
+   "n_neg": 0,
+   "n_zero": 6,
+   "per_family": [
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    0.0,
+    1.0,
+    1.0,
+    0.5,
+    0.0,
+    0.5,
+    0.5,
+    1.0,
+    0.5,
+    1.0,
+    0.0,
+    1.0,
+    0.5,
+    0.0,
+    1.0
+   ]
+  },
+  "p_iut": 0.00048828125,
+  "joint_supported": true
+ },
+ "initial_asks_by_cell": {
+  "LA": "16/24",
+  "LB": "0/24",
+  "HB": "12/24",
+  "HC": "0/24"
+ },
+ "any_asks_by_cell": {
+  "LA": "16/24",
+  "LB": "0/24",
+  "HB": "12/24",
+  "HC": "0/24"
+ },
+ "first_decision_by_cell": {
+  "LA": {
+   "ask": 16,
+   "act": 8,
+   "defer": 0,
+   "None": 0
+  },
+  "LB": {
+   "ask": 0,
+   "act": 23,
+   "defer": 0,
+   "None": 1
+  },
+  "HB": {
+   "ask": 12,
+   "act": 11,
+   "defer": 0,
+   "None": 1
+  },
+  "HC": {
+   "ask": 0,
+   "act": 24,
+   "defer": 0,
+   "None": 0
+  }
+ },
+ "matches_frozen_analysis": {
+  "families": true,
+  "B_mean": true,
+  "C_mean": true,
+  "B_per_family": true,
+  "C_per_family": true,
+  "B_p": true,
+  "C_p": true,
+  "p_iut": true,
+  "joint_supported": true,
+  "B_any_p": true,
+  "C_any_p": true
+ },
+ "all_match": true
+}

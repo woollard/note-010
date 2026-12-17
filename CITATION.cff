@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or data, please cite the technical note it
+  accompanies (preferred citation below) and this repository.
+type: software
+title: >-
+  Experiment Note 10 research artifact: Is It Worth Asking? Economic
+  Sensitivity of Agent Clarification in Muse Wonder 1.0
+abstract: >-
+  The crossed-diagonal scenario generator (gross value of information x
+  interruption cost, varied by a mean-preserving spread of stated status
+  values and by the stated cost alone) with exact invariance checks, the
+  frozen 24-family scenario population, oracle annotations and episode
+  manifest, all 96 recorded Muse Wonder 1.0 trajectories, the pre-registered
+  family-level analysis (benefit and cost contrasts, exact sign-flip tests,
+  family-cluster bootstrap, intersection-union test) and the original
+  independent verification tools for Experiment Note 10. The environment,
+  value-of-information oracle, model client, agent loop and scorer are the
+  shared ask-or-act harness of Experiment Note 07 (askact), installed at a
+  pinned commit.
+authors:
+  - family-names: Woollard
+    given-names: David M.
+repository-code: "https://github.com/woollard/note-010"
+license: Apache-2.0
+version: 1.0.0
+keywords:
+  - experimental-notes
+  - value of information
+  - clarification
+  - AI agents
+  - decision making
+  - model evaluation
+references:
+  - type: software
+    title: "Experiment Note 07 research artifact and shared ask-or-act harness"
+    authors:
+      - family-names: Woollard
+        given-names: David M.
+    repository-code: "https://github.com/woollard/note-007"
+    version: 1.0.0
+    commit: fe411700cfc234aac839934a03fad53b5e9cd97a
+  - type: software
+    title: "Experiment Note 08 research artifact"
+    authors:
+      - family-names: Woollard
+        given-names: David M.
+    repository-code: "https://github.com/woollard/note-008"
+    version: 1.0.0
+    commit: 18b0db4d44d6208540a8d9c7c656efda460c29d8
+preferred-citation:
+  type: report
+  title: "Is It Worth Asking? Economic Sensitivity of Agent Clarification in Muse Wonder 1.0"
+  authors:
+    - family-names: Woollard
+      given-names: David M.
+      affiliation: Standard AI
+  collection-title: Experiment Notes
+  number: "10"
+  year: 2026
+  month: 12
+  url: "https://labs.standard.ai/notes/Note-10.pdf"

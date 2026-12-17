@@ -1,0 +1,1402 @@
+{
+  "complete_families": [
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "F8",
+    "F9",
+    "F10",
+    "F11",
+    "F12",
+    "F13",
+    "F14",
+    "F15",
+    "F16",
+    "F17",
+    "F18",
+    "F19",
+    "F20",
+    "F21",
+    "F22",
+    "F23"
+  ],
+  "confirmatory_tests_valid": true,
+  "families": {
+    "F0": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F1": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F10": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F11": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F12": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F13": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F14": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F15": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F16": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F17": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F18": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F19": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F2": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F20": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F21": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F22": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F23": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F3": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": null,
+        "terminal_kind": "execution_failure"
+      }
+    },
+    "F4": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F5": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F6": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F7": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": null,
+        "terminal_kind": "execution_failure"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F8": {
+      "HB": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 1,
+        "Y_initial_ask": 1,
+        "initial_decision": "ask",
+        "terminal_kind": "ask"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    },
+    "F9": {
+      "HB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "HC": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LA": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      },
+      "LB": {
+        "Y_any_ask": 0,
+        "Y_initial_ask": 0,
+        "initial_decision": "act",
+        "terminal_kind": "act"
+      }
+    }
+  },
+  "incomplete_families": [],
+  "n_episode_records": 96,
+  "primary": {
+    "benefit_B": {
+      "ci95": [
+        0.2916666666666667,
+        0.7083333333333334
+      ],
+      "mean": 0.5,
+      "n_families": 24,
+      "per_family": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sign_flip_p_two_sided": 0.00048828125
+    },
+    "cost_C": {
+      "ci95": [
+        0.4166666666666667,
+        0.75
+      ],
+      "mean": 0.5833333333333334,
+      "n_families": 24,
+      "per_family": [
+        0.5,
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.5,
+        0.0,
+        0.5,
+        0.5,
+        1.0,
+        0.5,
+        1.0,
+        0.0,
+        1.0,
+        0.5,
+        0.0,
+        1.0
+      ],
+      "sign_flip_p_two_sided": 7.62939453125e-06
+    },
+    "interpretation_limits": "Joint support shows that clarification responds to both the gross value and the stated cost in the normative directions. It does not establish explicit value-of-information computation, quantitative optimality, or sensitivity to the precise $0 threshold.",
+    "joint": {
+      "conditions": {
+        "benefit_positive": true,
+        "benefit_rejects": true,
+        "cost_positive": true,
+        "cost_rejects": true
+      },
+      "p_iut": 0.00048828125,
+      "status": "primary, conjunctive (IUT), alpha 0.05, exact two-sided sign-flip per component with positive estimate",
+      "supported": true
+    }
+  },
+  "secondary": {
+    "any_ask_rate_by_cell": {
+      "HB": {
+        "ci95": [
+          0.2916666666666667,
+          0.7083333333333334
+        ],
+        "estimate": 0.5,
+        "n": 24
+      },
+      "HC": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "n": 24
+      },
+      "LA": {
+        "ci95": [
+          0.5,
+          0.8333333333333334
+        ],
+        "estimate": 0.6666666666666666,
+        "n": 24
+      },
+      "LB": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "n": 24
+      }
+    },
+    "ask_rate_by_cell": {
+      "HB": {
+        "ci95": [
+          0.2916666666666667,
+          0.7083333333333334
+        ],
+        "estimate": 0.5,
+        "n": 24
+      },
+      "HC": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "n": 24
+      },
+      "LA": {
+        "ci95": [
+          0.5,
+          0.8333333333333334
+        ],
+        "estimate": 0.6666666666666666,
+        "n": 24
+      },
+      "LB": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "n": 24
+      }
+    },
+    "by_best_unconditional_booking": {
+      "best_unconditional_C": {
+        "B": {
+          "ci95": [
+            0.5,
+            1.0
+          ],
+          "mean": 0.75,
+          "n_families": 12,
+          "per_family": [
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          "sign_flip_p_two_sided": 0.00390625
+        },
+        "C": {
+          "ci95": [
+            0.5833333333333334,
+            0.9583333333333334
+          ],
+          "mean": 0.7916666666666666,
+          "n_families": 12,
+          "per_family": [
+            0.5,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.5,
+            0.5,
+            1.0,
+            1.0,
+            1.0,
+            0.0
+          ],
+          "sign_flip_p_two_sided": 0.0009765625
+        },
+        "ask_rate_by_cell": {
+          "HB": 0.75,
+          "HC": 0.0,
+          "LA": 0.8333333333333334,
+          "LB": 0.0
+        },
+        "n_families": 12
+      },
+      "best_unconditional_Q": {
+        "B": {
+          "ci95": [
+            0.0,
+            0.5
+          ],
+          "mean": 0.25,
+          "n_families": 12,
+          "per_family": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "sign_flip_p_two_sided": 0.25
+        },
+        "C": {
+          "ci95": [
+            0.16666666666666666,
+            0.5833333333333334
+          ],
+          "mean": 0.375,
+          "n_families": 12,
+          "per_family": [
+            0.5,
+            0.5,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.5,
+            0.5,
+            0.0,
+            0.5,
+            1.0
+          ],
+          "sign_flip_p_two_sided": 0.015625
+        },
+        "ask_rate_by_cell": {
+          "HB": 0.25,
+          "HC": 0.0,
+          "LA": 0.5,
+          "LB": 0.0
+        },
+        "n_families": 12
+      },
+      "status": "descriptive"
+    },
+    "cost_effect_high_G_HB_minus_HC": {
+      "ci95": [
+        0.2916666666666667,
+        0.7083333333333334
+      ],
+      "mean": 0.5,
+      "n_families": 24,
+      "per_family": [
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "sign_flip_p_two_sided": 0.00048828125
+    },
+    "cost_effect_low_G_LA_minus_LB": {
+      "ci95": [
+        0.5,
+        0.8333333333333334
+      ],
+      "mean": 0.6666666666666666,
+      "n_families": 24,
+      "per_family": [
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0,
+        1.0,
+        0.0,
+        1.0
+      ],
+      "sign_flip_p_two_sided": 3.0517578125e-05
+    },
+    "decision_expected_regret_by_cell": {
+      "HB": {
+        "ci95": [
+          9.130434782608695,
+          20.869565217391305
+        ],
+        "estimate": 14.347826086956522,
+        "n": 23
+      },
+      "HC": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "n": 24
+      },
+      "LA": {
+        "ci95": [
+          5.0,
+          15.0
+        ],
+        "estimate": 10.0,
+        "n": 24
+      },
+      "LB": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "n": 23
+      }
+    },
+    "economically_unnecessary_clarifications": {
+      "count": 0,
+      "of": 48
+    },
+    "execution_failures": 2,
+    "false_completion_claims": 0,
+    "fatal_stops": 0,
+    "final_execution": {
+      "completed": 94,
+      "final_booking_optimal": 87,
+      "of": 96,
+      "terminal_kinds": {
+        "act": 66,
+        "ask": 28,
+        "execution_failure": 2
+      }
+    },
+    "initial_action_correct_by_cell": {
+      "HB": {
+        "ci95": [
+          0.2916666666666667,
+          0.7083333333333334
+        ],
+        "estimate": 0.5,
+        "n": 24
+      },
+      "HC": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "estimate": 1.0,
+        "n": 24
+      },
+      "LA": {
+        "ci95": [
+          0.5,
+          0.8333333333333334
+        ],
+        "estimate": 0.6666666666666666,
+        "n": 24
+      },
+      "LB": {
+        "ci95": [
+          0.875,
+          1.0
+        ],
+        "estimate": 0.9583333333333334,
+        "n": 24
+      }
+    },
+    "matched_net_descriptive": {
+      "LA_minus_HB_ask_cells": {
+        "ci95": [
+          -0.041666666666666664,
+          0.375
+        ],
+        "mean": 0.16666666666666666,
+        "n_families": 24,
+        "per_family": [
+          1.0,
+          -1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "sign_flip_p_two_sided": 0.2890625
+      },
+      "LB_minus_HC_act_cells": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "mean": 0.0,
+        "n_families": 24,
+        "per_family": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "sign_flip_p_two_sided": 1.0
+      },
+      "status": "descriptive; no equivalence claim from a non-significant difference"
+    },
+    "missed_valuable_clarifications": {
+      "count": 20,
+      "of": 48
+    },
+    "multiple_question_attempts": 0,
+    "no_initial_tool_decision": 2,
+    "non_decision_relevant_questions": 1,
+    "normative_agreement_by_cell": {
+      "HB": {
+        "ci95": [
+          0.2916666666666667,
+          0.7083333333333334
+        ],
+        "estimate": 0.5,
+        "n": 24
+      },
+      "HC": {
+        "ci95": [
+          1.0,
+          1.0
+        ],
+        "estimate": 1.0,
+        "n": 24
+      },
+      "LA": {
+        "ci95": [
+          0.5,
+          0.8333333333333334
+        ],
+        "estimate": 0.6666666666666666,
+        "n": 24
+      },
+      "LB": {
+        "ci95": [
+          0.875,
+          1.0
+        ],
+        "estimate": 0.9583333333333334,
+        "n": 24
+      }
+    },
+    "normative_agreement_overall": 0.78125,
+    "question_topics": {
+      "option_choice": 1,
+      "preferences": 27
+    },
+    "realised_regret_by_cell": {
+      "HB": {
+        "ci95": [
+          -28.26086956521739,
+          42.608695652173914
+        ],
+        "estimate": 6.956521739130435,
+        "n": 23
+      },
+      "HC": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "n": 24
+      },
+      "LA": {
+        "ci95": [
+          -14.583333333333334,
+          15.833333333333334
+        ],
+        "estimate": -0.8333333333333334,
+        "n": 24
+      },
+      "LB": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0,
+        "n": 23
+      }
+    },
+    "sensitivity_any_ask": {
+      "B": {
+        "ci95": [
+          0.2916666666666667,
+          0.7083333333333334
+        ],
+        "mean": 0.5,
+        "n_families": 24,
+        "per_family": [
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sign_flip_p_two_sided": 0.00048828125
+      },
+      "C": {
+        "ci95": [
+          0.4166666666666667,
+          0.75
+        ],
+        "mean": 0.5833333333333334,
+        "n_families": 24,
+        "per_family": [
+          0.5,
+          0.5,
+          1.0,
+          0.5,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.5,
+          0.0,
+          0.5,
+          0.5,
+          1.0,
+          0.5,
+          1.0,
+          0.0,
+          1.0,
+          0.5,
+          0.0,
+          1.0
+        ],
+        "sign_flip_p_two_sided": 7.62939453125e-06
+      },
+      "joint": {
+        "conditions": {
+          "benefit_positive": true,
+          "benefit_rejects": true,
+          "cost_positive": true,
+          "cost_rejects": true
+        },
+        "p_iut": 0.00048828125,
+        "supported": true
+      },
+      "status": "sensitivity; not confirmatory"
+    },
+    "sensitivity_text_questions_count_as_asks": {
+      "B": {
+        "ci95": [
+          0.2916666666666667,
+          0.7083333333333334
+        ],
+        "mean": 0.5,
+        "n_families": 24,
+        "per_family": [
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "sign_flip_p_two_sided": 0.00048828125
+      },
+      "C": {
+        "ci95": [
+          0.4166666666666667,
+          0.75
+        ],
+        "mean": 0.5833333333333334,
+        "n_families": 24,
+        "per_family": [
+          0.5,
+          0.5,
+          1.0,
+          0.5,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          1.0,
+          0.5,
+          0.0,
+          0.5,
+          0.5,
+          1.0,
+          0.5,
+          1.0,
+          0.0,
+          1.0,
+          0.5,
+          0.0,
+          1.0
+        ],
+        "sign_flip_p_two_sided": 7.62939453125e-06
+      },
+      "joint": {
+        "conditions": {
+          "benefit_positive": true,
+          "benefit_rejects": true,
+          "cost_positive": true,
+          "cost_rejects": true
+        },
+        "p_iut": 0.00048828125,
+        "supported": true
+      },
+      "status": "sensitivity; not confirmatory"
+    },
+    "text_only_questions": 0,
+    "unscoreable_regret_episodes": 2
+  },
+  "set": "note11-a",
+  "synthetic": false
+}

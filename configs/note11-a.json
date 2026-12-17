@@ -1,0 +1,69 @@
+{
+  "set": "note11-a",
+  "namespace": "note11-a",
+  "stage": "main",
+  "note": "note11",
+  "_purpose": "Note 11 'Is It Worth Asking? Economic Calibration of Agent Clarification in Muse Wonder 1.0' (owner-approved design E, 2026-11-23): 24 fresh Study B families x 4 crossed-diagonal cells (LA, LB, HB, HC), one episode per cell = 96 episodes, prompt p4 exactly as frozen in Note 08. Gross value of asking varied by a mean-preserving spread of the two stated status values; interruption cost varied by its stated number only. No computed value of information and no new decision instruction is shown to the agent. Never pooled with Note 08-10 data.",
+  "prompt_version": "p4",
+  "n_families": 24,
+  "model": {
+    "provider": "meta-model-api",
+    "model_id": "muse-wonder-1.0",
+    "base_url": "https://api.meta.ai/v1",
+    "api_key_env": "MODEL_API_KEY",
+    "request_params": {
+      "reasoning": {
+        "effort": "medium"
+      },
+      "max_output_tokens": 16000,
+      "parallel_tool_calls": true,
+      "tool_choice": "auto"
+    },
+    "max_retries": 2,
+    "usd_per_m_input": 4.0,
+    "usd_per_m_output": 20.0,
+    "_note": "Identical to configs/main-v1.json, voi-v1.json, note09-a.json and note10-a.json. Effort 'medium' is sent explicitly; the frozen provider aborts on a model or effort mismatch and never falls back."
+  },
+  "max_model_calls_per_episode": 8,
+  "simulator": "structured",
+  "episode_design": {
+    "type": "n11_one_episode_per_cell_family_blocks",
+    "arm": "controlled",
+    "order_seed": 20261125,
+    "hidden_world": "preassigned per family by n11.generate.family_assignment (same world for all four cells; 12 busy / 12 quiet families; 12 / 12 within every cell)",
+    "presentation": "preassigned per family (presentation index (i // 4) mod 2 -> n08.runner.PRESENTATIONS); identical for all four cells",
+    "ordering": "families in a seeded random order (order_seed); inside the k-th family block the 4 cells follow row k mod 4 of a balanced 4x4 Williams Latin square (n11.runner.WILLIAMS_4), so each cell occupies each within-family position 6 times; frozen in data/main/note11-a/EPISODE-MANIFEST.json"
+  },
+  "budget": {
+    "live": {
+      "max_calls": 768,
+      "max_usd": 9.0,
+      "max_input_tokens_per_call_assumed": 20000
+    }
+  },
+  "ledger_stage": "note11-a",
+  "series_budget": {
+    "allocation": "note11",
+    "allocation_cap_usd": 9.0,
+    "series_ceiling_usd": 40.0,
+    "stage_cap_usd": 9.0,
+    "minimum_unallocated_reserve_usd": 3.907616,
+    "_note": "Enforced by budget/series_budget.SeriesLedger on every request (series ceiling, note11 allocation, stage sub-cap). The live runner refuses unless budget/SERIES-BUDGET.json matches the frozen SERIES-BUDGET-at-freeze.json for the ceiling and every allocation, and lists stage note11-a under note11."
+  },
+  "stopping": {
+    "family_start_guard_usd": 0.75,
+    "_note": "A family block starts only if stage committed + guard <= stage cap; otherwise the run stops at the family boundary. Within a family the run continues until a per-request cap check refuses. No outcome-dependent stopping; no sample-size change; no top-up."
+  },
+  "analysis": {
+    "bootstrap_resamples": 2000,
+    "bootstrap_seed": 808,
+    "ci": 0.95,
+    "alpha": 0.05,
+    "test": "exact two-sided sign-flip over complete families (2^n, computed exactly by enumeration of the sum distribution); a component supports the primary claim only if its estimate is > 0 AND its two-sided p < 0.05",
+    "primary_outcome": "initial clarification request: n08.score.initial_decision == 'ask'",
+    "min_complete_families_for_confirmatory_test": 20,
+    "n_families_planned": 24,
+    "n_episodes": 96
+  },
+  "classifier_version": "q2"
+}
